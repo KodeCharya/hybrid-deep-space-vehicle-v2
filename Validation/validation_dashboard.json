@@ -1,0 +1,265 @@
+{
+  "title": "Hybrid Deep Space Vehicle V2 - Validation Dashboard",
+  "generated_at": "2026-12-27 21:26:37",
+  "duration_s": 8.1,
+  "summary": {
+    "PASS": 33,
+    "FAIL": 0,
+    "ERROR": 0,
+    "SKIP": 0,
+    "NOT_PERFORMED": 9
+  },
+  "overall": "PASS",
+  "categories": {
+    "TestConfig": "JSON integrity, component database, interfaces, assumptions, CSV consistency",
+    "TestGeometry": "Blender/OpenSCAD mm sync, hierarchy, IDs, envelope separation, LOD counts",
+    "TestBudgets": "Mass/power/thermal closure, warnings, CoM and inertia",
+    "TestPhysics": "Independent recomputation of reactor, EP, NTP, radiator, solar, battery, FE results",
+    "TestSimulation": "Mission ODE outputs, CSV, independent analytic burn check",
+    "TestExports": "STL/OBJ/GLB integrity, 13 watertight detailed STLs, renders, plots",
+    "TestCAD": "OpenSCAD compilation and source presence"
+  },
+  "tests": [
+    {
+      "test": "__main__.TestBudgets.test_centre_of_mass_and_inertia",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_consistency_warnings_present",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_mass_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_power_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_thermal_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestCAD.test_cad_compilation",
+      "category": "TestCAD",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestCAD.test_openscad_source_files",
+      "category": "TestCAD",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_assumption_register",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_budget_csv_consistency",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_component_database_fields",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_interface_references_valid",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_master_json_integrity",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_detailed_component_stls",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_engineering_analysis_files",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_exports_integrity",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_renders_and_plots_present",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_assembly_hierarchy",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_blender_open_scad_consistency",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_component_envelope_separation",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_component_ids_registered",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_no_detail_object_name_collisions",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_openscad_sync_dimensions",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ep_equations_independent",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ep_isp_sensitivity_monotonic",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_no_fabricated_results_labelled",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ntp_equations",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_radiator_area_calculation",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_reactor_energy_balance",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_solar_power_calculation",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_structural_fe_results",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_mission_simulation_results",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_mission_timeseries_csv",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_simulation_integrates_independently",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    }
+  ],
+  "not_performed": [
+    {
+      "item": "Neutron transport / criticality / reactor physics",
+      "reason": "Requires validated specialist code and qualified nuclear data; only 0-D energy balance performed."
+    },
+    {
+      "item": "CFD coolant / radiator flow analysis",
+      "reason": "No CFD solver installed; first-order coolant transport only."
+    },
+    {
+      "item": "Detailed finite-element stress analysis (CalculiX/Abaqus/ANSYS)",
+      "reason": "Solvers not installed; an idealised 3-D pin-jointed bar FE was solved with NumPy instead."
+    },
+    {
+      "item": "Brayton cycle off-design performance",
+      "reason": "No Brayton cycle code; efficiency treated as parameter."
+    },
+    {
+      "item": "Radiation dose / shield transport analysis",
+      "reason": "Requires radiation transport tool and source term; shield mass is an assumption."
+    },
+    {
+      "item": "Ephemeris / SPICE / Tudat trajectory optimisation",
+      "reason": "Not available; planar two-body spiral integrated with scipy only."
+    },
+    {
+      "item": "Thruster lifetime, erosion and plume models",
+      "reason": "Generic algebraic performance model only."
+    },
+    {
+      "item": "Modal, dynamic, fatigue and buckling eigenvalue FEA",
+      "reason": "Not performed; only Euler column hand check."
+    },
+    {
+      "item": "Physical hardware tests",
+      "reason": "Conceptual desk study; no hardware exists."
+    }
+  ],
+  "caveats": [
+    "PASS means the automated check ran and its mathematical / file assertion held. It does not mean the underlying design is flight-qualified.",
+    "Most input masses, temperatures and efficiencies are ASSUMPTIONS (see engineering_assumptions.json).",
+    "External FEA, CFD, neutronics and ephemeris tools were not available; lower-fidelity alternatives are documented in the reports."
+  ]
+}
