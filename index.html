@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>HDSV V2 Design Review</title>
+<style>body{background:#0b1220;color:#e6edf5;font-family:Segoe UI,Arial,sans-serif;margin:0;padding:24px;}
+.slide{background:#101a2c;border:1px solid #2a3a52;border-radius:10px;padding:22px 28px;margin:0 auto 22px;max-width:1100px;}
+h1{color:#4fd1c5;margin:0 0 8px;} h2{color:#4fd1c5;margin:0 0 12px;} p{line-height:1.55;}
+img{max-width:100%;max-height:420px;border-radius:6px;margin-top:12px;display:block;}
+.tag{color:#90cdf4;font-size:12px;letter-spacing:1px;text-transform:uppercase;}</style></head><body>
+<div class='slide'><div class='tag'>SLIDE 1 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Hybrid Nuclear-Solar Deep Space Vehicle</h1>
+<p>V2 Design Review - conceptual engineering demonstrator<br>2026-12-27</p>
+<p style='color:#c9d6e6'>Project V2: physics, mechanical detail, simulation, validation.<br>Reference architecture: KodeCharya (Medium article).</p>
+</div>
+<div class='slide'><div class='tag'>SLIDE 2 / 12 - HDSV V2 DESIGN REVIEW</div><h1>What changed from V1</h1>
+<p>V1: 717 visual mesh objects.<br>V2: 3,060 meshes; 2,343 functional detail objects (LOD 2/3).<br>Added: master database, 8 physics/simulation models, 18 plots, 11 new renders, 13 printable parts, 16 documents, 33 tests.</p>
+<img src='Renders/v2/v2_hero.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 3 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Master engineering database</h1>
+<p>21 components with mass, CoM, material, temperature window, power, heat, interfaces, source and confidence.<br>26 labelled assumptions (High/Medium/Low).<br>Wet mass 24.30 t (dry 13.59 t + 20% margin + 8 t Xe).</p>
+<p style='color:#c9d6e6'>Wet mass is inside the 20-50 t reference range (14%).<br>Most component masses remain low-confidence assumptions.</p>
+</div>
+<div class='slide'><div class='tag'>SLIDE 4 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Power system</h1>
+<p>Reactor 800 kWth -> 200 kWe at 25% efficiency.<br>Auxiliaries 19.3 kWe; EP 170 kWe; spare 10.7 kWe.<br>Power balance closes exactly.<br>Solar: 33.5 kWe BOL at 1 AU, 1.24 kWe at Jupiter.</p>
+<img src='Engineering_Analysis/plots/14_power_flow_diagram.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 5 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Thermal: radiator sizing</h1>
+<p>Main loop 617.5 kW; Q = eps sigma A (T^4 - T_space^4).<br>At 500 K: 113.9 m2 two-sided, 227.8 m2 one-sided required.<br>Existing 260 m2: 2.28x margin two-sided, 1.14x one-sided.<br>Equilibrium T: 406.8 K (two-sided).</p>
+<img src='Engineering_Analysis/plots/02_radiator_sizing.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 6 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Electric propulsion</h1>
+<p>6 ion (20 kWe, Isp 3000 s) + 4 Hall (12.5 kWe, Isp 1800 s).<br>Thrust 8.42 N; mdot 30.82 kg/day; Isp_eff 2406 s.<br>Burn 259.5 days; delta-v 9420.9 m/s with 8 t Xe.</p>
+<img src='Engineering_Analysis/plots/04_ep_performance.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 7 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Structural analysis</h1>
+<p>Bar-element FE: 76 nodes, 220 elements, truss mass 558.6 kg.<br>Axial 1 g: 49.7 MPa PASS; buckling margin 3.55; tip deflection 31.2 mm.<br>Lateral 0.2 g: 397 MPa FAIL -> limit to <= 0.1 g or stiffen.</p>
+<img src='Engineering_Analysis/plots/09_truss_fe_results.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 8 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Mission analysis</h1>
+<p>Planar heliocentric spiral from 1 AU, tangential thrust, 8 t Xe.<br>Reaches 2.50 AU at 5 years; crosses Mars at 214.5 days.<br>Jupiter (5.204 AU) NOT reached: needs ~12.3 t Xe at current ve_eff.<br>Mission feasibility not claimed.</p>
+<img src='Engineering_Analysis/plots/10_mission_distance_velocity.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 9 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Mechanical detail (LOD 2/3)</h1>
+<p>Radiator headers, 72 channels, 96 frame rails, hinge clevises, sensors.<br>Brayton machinery: turbines, compressors, alternators, recuperators, HX.<br>EP: gimbals, magnetic circuits, cathodes, feed plumbing, PPUs.<br>Truss: 76 gussets, bolts, trays, plates, access panels.</p>
+<img src='Renders/v2/v2_reactor_cutaway.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 10 / 12 - HDSV V2 DESIGN REVIEW</div><h1>OpenSCAD engineering components</h1>
+<p>13 parametric parts: truss joint, bracket, plate, hinge, panel frame, pipe fitting, cable bracket, tank saddle, thruster mount, antenna mount, housing, access panel, electrical box.<br>All 13 exported as watertight STLs.</p>
+<img src='Renders/v2/v2_truss_joint.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 11 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Validation</h1>
+<p>33 PASS, 0 FAIL, 0 ERROR; 9 analyses listed NOT PERFORMED.<br>Not performed: neutronics, CFD, certified FEA, radiation transport, SPICE/Tudat, hardware tests.</p>
+<img src='Engineering_Analysis/plots/00_validation_dashboard.png'>
+</div>
+<div class='slide'><div class='tag'>SLIDE 12 / 12 - HDSV V2 DESIGN REVIEW</div><h1>Open warnings and next steps</h1>
+<p>1. Mission reach: 8 t Xe reaches 2.50 AU, not Jupiter (~12.3 t Xe needed).<br>2. Radiator one-sided margin 1.14x (< 20% policy).<br>3. Lateral 0.2 g truss case fails; limit to <= 0.1 g or stiffen.<br>4. Coolant inlet 620 K vs 500 K surface inconsistency.<br>5. Replace low-confidence assumptions with vendor/specialist data.</p>
+<p style='color:#c9d6e6'>Next: detailed FEA/CFD, radiation transport, qualified thruster/reactor data, optimised trajectory (SPICE/Tudat), larger propellant architecture.</p>
+</div>
+</body></html>
