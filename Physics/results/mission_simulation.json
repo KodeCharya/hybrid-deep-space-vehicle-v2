@@ -1,0 +1,103 @@
+{
+  "title": "Heliocentric low-thrust spiral mission simulation",
+  "model_class": "Planar heliocentric two-body ODE with constant tangential EP thrust; numerically integrated (DOP853). Not an optimised trajectory.",
+  "equations": [
+    "dr/dt = vr",
+    "dvr/dt = vt^2/r - mu/r^2",
+    "dvt/dt = -vr*vt/r + F/m",
+    "dm/dt = -mdot",
+    "v_circular = sqrt(mu/r)",
+    "dv_edelbaum_spiral = v1 - v2"
+  ],
+  "inputs": {
+    "initial_orbit": "circular heliocentric at 1.0 AU",
+    "wet_mass_kg": 24303.8,
+    "dry_mass_kg": 16303.8,
+    "propellant_kg": 8000.0,
+    "thrust_N": 8.4183,
+    "mdot_kg_s": 0.0003567,
+    "effective_ve_m_s": 23597.4,
+    "reactor_net_kwe": 180.7,
+    "solar_array_area_m2": 96.0,
+    "duration_years": 5.0,
+    "source": "Physics/electric_propulsion.json, A-014, A-015, A-019, A-024"
+  },
+  "integration": {
+    "method": "scipy solve_ivp DOP853",
+    "rtol": 1e-09,
+    "points_returned": 4000
+  },
+  "results": {
+    "burn_duration_days": 259.6,
+    "delta_v_total_m_s": 9420.9,
+    "propellant_used_kg": 8000.0,
+    "final_mass_kg": 16303.8,
+    "distance_at_0p5yr_au": 1.376,
+    "distance_at_1yr_au": 2.337,
+    "distance_at_2yr_au": 3.536,
+    "distance_at_5yr_au": 2.502,
+    "equivalent_circular_radius_from_dv_au": 2.14,
+    "crossing_times_days": {
+      "Mars_1.524AU": 214.5,
+      "Ceres_2.77AU": 455.5,
+      "Jupiter_5.204AU": null,
+      "Saturn_9.58AU": null,
+      "Uranus_19.2AU": null
+    },
+    "markers": {
+      "0.5_yr": {
+        "r_au": 1.376,
+        "v_orb_km_s": 27.77,
+        "mass_kg": 18674.1,
+        "propellant_used_kg": 5629.7,
+        "cumulative_dv_m_s": 6217.8
+      },
+      "1.0_yr": {
+        "r_au": 2.337,
+        "v_orb_km_s": 20.05,
+        "mass_kg": 16303.8,
+        "propellant_used_kg": 8000.0,
+        "cumulative_dv_m_s": 9420.9
+      },
+      "2.0_yr": {
+        "r_au": 3.536,
+        "v_orb_km_s": 12.02,
+        "mass_kg": 16303.8,
+        "propellant_used_kg": 8000.0,
+        "cumulative_dv_m_s": 9420.9
+      },
+      "3.0_yr": {
+        "r_au": 3.312,
+        "v_orb_km_s": 13.35,
+        "mass_kg": 16303.8,
+        "propellant_used_kg": 8000.0,
+        "cumulative_dv_m_s": 9420.9
+      },
+      "5.0_yr": {
+        "r_au": 2.502,
+        "v_orb_km_s": 18.76,
+        "mass_kg": 16303.8,
+        "propellant_used_kg": 8000.0,
+        "cumulative_dv_m_s": 9420.9
+      }
+    },
+    "edelbaum_reference": {
+      "dv_spiral_1au_to_jupiter_m_s": 16728.0,
+      "dv_spiral_1au_to_saturn_m_s": 20162.0,
+      "propellant_needed_for_jupiter_spiral_kg": 12342.0
+    }
+  },
+  "findings": [
+    "With 8000 kg Xenon at 170 kWe the EP cluster burns for 260 days and delivers 9421 m/s.",
+    "After 5 years the spacecraft reaches 2.50 AU. Jupiter (5.204 AU) is not reached.",
+    "A circular low-thrust spiral to Jupiter needs about 16728 m/s (Edelbaum reference). That needs about 12342 kg of Xenon at the current effective exhaust velocity, not 8000 kg.",
+    "Outer-planet reach requires more propellant (larger tanks or a tanker), higher Isp, or a different mission architecture (e.g. gravity assist). Mission feasibility is NOT claimed."
+  ],
+  "limitations": [
+    "Two-body heliocentric dynamics only; no planetary ephemerides, gravity assists, launch/assembly orbit or planetary capture modelling.",
+    "Thrust is always tangential prograde; no steering law optimisation.",
+    "Reactor power is assumed constant; solar power is computed for comparison only and is not used to drive the thrusters.",
+    "Ephemeris/SPICE and Tudat were not available in this environment; scipy solve_ivp is the implemented lower-fidelity alternative."
+  ],
+  "confidence": "Medium (numerical method) / Low (assumptions)"
+}

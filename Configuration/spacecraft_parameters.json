@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "project": "HYBRID NUCLEAR-SOLAR DEEP SPACE VEHICLE",
+    "design_class": "CONCEPTUAL SPACECRAFT",
+    "reference_architecture": "KODECHARYA",
+    "reference_article": "https://medium.com/@kodecharya/systems-engineering-review-subsystem-trade-offs-for-a-hybrid-power-deep-space-vehicle-6ca55e4535ae",
+    "units_blender": "metres (1 Blender unit = 1 m)",
+    "units_openscad": "millimetres (1 m = 1000 mm)",
+    "model_status": "CONCEPTUAL DESIGN",
+    "data_classes": {
+      "article_derived": ["gross_mass_kg_range", "reference_power_kwe", "radiator_area_per_100kwe_m2", "radiator_temperature_k", "radiation_shadow_deg", "mission_duration", "structural_materials"],
+      "visualization_assumption": ["nominal_mass_kg", "nominal_power_kwe", "overall_length_m", "all positions and dimensions", "solar_array_output_kwe", "battery_capacity_kwh", "distribution_voltage_vdc"],
+      "requires_validation": ["reactor_geometry", "thermal_equilibrium", "radiation_transport", "thrust_performance", "structural_loads", "mass_budget_closure", "ntp_qualification"]
+    }
+  },
+
+  "overall": {
+    "total_length_m": 58.0,
+    "x_min_m": -29.0,
+    "x_max_m": 29.0,
+    "nominal_mass_kg": 30000.0,
+    "gross_mass_kg_range": [20000.0, 50000.0],
+    "mission_duration_years": 5,
+    "reference_power_kwe": 200.0,
+    "reactor_power_range_kwe": [50.0, 300.0],
+    "nominal_power_kwe": 200.0,
+    "distribution_voltage_vdc": [600.0, 1000.0],
+    "truss_start_x_m": -22.0,
+    "truss_end_x_m": 22.0,
+    "truss_length_m": 44.0,
+    "truss_cross_section_m": 2.2,
+    "truss_beam_size_m": 0.12,
+    "truss_bay_spacing_m": 2.5,
+    "structural_materials": ["carbon-fiber composite", "aluminum-lithium alloy", "titanium alloy"],
+    "assembly": "in-space assembly",
+    "main_structure": "longitudinal space-frame truss",
+    "axis_convention": "+X reactor/propulsion end, -X payload/avionics end, Y lateral, Z vertical"
+  },
+
+  "reactor": {
+    "id": "R-01",
+    "name": "Nuclear Reactor Module",
+    "center_x_m": 26.2,
+    "length_m": 5.4,
+    "radius_m": 1.3,
+    "casing_radius_m": 1.42,
+    "center_ring_radius_m": 1.55,
+    "end_cap_length_m": 0.35,
+    "support_strut_count": 6
+  },
+  "shielding": {
+    "id": "SH-01",
+    "name": "Radiation Shielding Assembly",
+    "center_x_m": 23.3,
+    "radius_m": 2.6,
+    "thickness_m": 0.55,
+    "shadow_cone_deg": 10.0,
+    "note": "10 degree shadow cone is a conceptual article value, not radiation transport analysis"
+  },
+  "power_conversion": {
+    "id": "PC-01",
+    "name": "Power Conversion System",
+    "center_x_m": 22.0,
+    "unit_count": 4,
+    "ring_radius_m": 1.75,
+    "unit_size_m": [0.95, 0.8, 0.8],
+    "converter_type": "Brayton/Stirling converter representation"
+  },
+  "power_conditioning": {
+    "id": "PCS-01",
+    "name": "Power Conditioning Electronics",
+    "center_x_m": 20.4,
+    "box_count": 4,
+    "ring_radius_m": 1.5,
+    "box_size_m": [0.9, 0.6, 0.6]
+  },
+
+  "radiator": {
+    "id": "RD-01",
+    "name": "Thermal Radiator Assembly",
+    "center_x_m": 15.0,
+    "wing_count": 2,
+    "wing_length_x_m": 13.0,
+    "wing_span_y_m": 10.0,
+    "wing_thickness_m": 0.12,
+    "panel_segments_x": 6,
+    "panel_segments_y": 2,
+    "boom_radius_m": 0.06,
+    "boom_count_per_wing": 2,
+    "attachment_offset_y_m": 1.15,
+    "area_target_m2": 260.0,
+    "area_per_100kwe_m2": 130.0,
+    "temperature_k": 500.0,
+    "heat_pipe_radius_m": 0.035,
+    "heat_pipe_count_per_wing": 12
+  },
+
+  "solar": {
+    "id": "SA-01",
+    "name": "Solar Array Assembly",
+    "wing_count_total": 4,
+    "wings_per_side": 2,
+    "wing_length_x_m": 8.0,
+    "wing_span_y_m": 3.0,
+    "wing_thickness_m": 0.06,
+    "wing_centers_x_m": [-15.0, -6.0],
+    "attachment_offset_y_m": 1.15,
+    "panel_segments_x": 4,
+    "panel_segments_y": 3,
+    "boom_radius_m": 0.045,
+    "nominal_output_kwe": 30.0,
+    "stowed_scale": 0.04,
+    "hinge_radius_m": 0.12
+  },
+
+  "payload": {
+    "id": "PB-01",
+    "name": "Payload Bus",
+    "center_x_m": -25.2,
+    "length_m": 6.4,
+    "radius_m": 1.5,
+    "end_cap_radius_m": 1.3,
+    "instrument_platform_count": 2,
+    "mli_band_count": 3,
+    "service_panel_count": 4
+  },
+  "avionics": {
+    "id": "AV-01",
+    "name": "Avionics Module",
+    "center_x_m": -23.4,
+    "box_size_m": [0.9, 1.0, 0.8],
+    "module_count": 4
+  },
+
+  "antenna": {
+    "hg_dish": {
+      "id": "AN-01",
+      "name": "High-Gain Dish Antenna",
+      "center_x_m": -28.9,
+      "radius_m": 2.0,
+      "depth_m": 0.7,
+      "facing": "-X"
+    },
+    "low_gain_count": 4,
+    "low_gain_length_m": 1.2,
+    "star_tracker_count": 2,
+    "camera_count": 2,
+    "lidar": {"id": "SENS-04", "name": "LIDAR Sensor", "radius_m": 0.22, "length_m": 0.35}
+  },
+
+  "propulsion_electric": {
+    "id": "EP-01",
+    "name": "Electric Propulsion Assembly",
+    "thrust_frame_x_m": 28.6,
+    "ring_radius_m": 2.55,
+    "ion_thruster_count": 6,
+    "hall_thruster_count": 4,
+    "ion_thruster_radius_m": 0.34,
+    "ion_thruster_length_m": 0.8,
+    "hall_thruster_radius_m": 0.26,
+    "hall_thruster_length_m": 0.55,
+    "gimbal_radius_m": 0.18,
+    "ppu_box_size_m": [0.7, 0.55, 0.5],
+    "ppu_count": 4,
+    "propellant_tank_radius_m": 0.75,
+    "propellant_tank_count": 4,
+    "propellant_tank_centers_x_m": [19.4, 20.4],
+    "note": "article: NEP main propulsion; Hall thrusters shown as modular alternative arrangement"
+  },
+
+  "propulsion_ntp": {
+    "id": "NTP-01",
+    "name": "Optional Nuclear Thermal Propulsion",
+    "enabled": false,
+    "module_count": 1,
+    "engine_center_x_m": 34.0,
+    "engine_radius_m": 0.8,
+    "engine_length_m": 2.4,
+    "nozzle_exit_radius_m": 1.6,
+    "nozzle_length_m": 1.8,
+    "nozzle_x_m": 36.6,
+    "tank_radius_m": 1.2,
+    "tank_center_x_m": 31.2,
+    "note": "separate optional propulsion architecture; not interchangeable with electric thrusters; not flight-qualified"
+  },
+
+  "power_system": {
+    "battery": {
+      "id": "ES-01",
+      "name": "Energy Storage System",
+      "module_count": 4,
+      "module_size_m": [1.0, 0.9, 0.7],
+      "module_centers_x_m": [-1.5, -0.3, 0.9, 2.1],
+      "offset_y_m": 0.0,
+      "offset_z_m": -1.45,
+      "nominal_capacity_kwh": 100.0
+    },
+    "pmad": {
+      "id": "PM-01",
+      "name": "Power Management and Distribution",
+      "box_count": 3,
+      "box_size_m": [1.1, 0.9, 0.7],
+      "centers_x_m": [-4.0, -2.8, -1.6],
+      "offset_z_m": 1.45
+    },
+    "bus_voltage_vdc": [600.0, 1000.0],
+    "cable_conduit_radius_m": 0.045
+  },
+
+  "collections": [
+    "01_MAIN_STRUCTURE",
+    "02_REACTOR_ASSEMBLY",
+    "03_RADIATOR_SYSTEM",
+    "04_SOLAR_ARRAYS",
+    "05_PAYLOAD_MODULE",
+    "06_AVIONICS",
+    "07_ELECTRIC_PROPULSION",
+    "08_NUCLEAR_THERMAL_PROPULSION",
+    "09_POWER_SYSTEM",
+    "10_THERMAL_SYSTEM",
+    "11_STRUCTURAL_CONNECTIONS",
+    "12_ANTENNAS_AND_SENSORS",
+    "13_LABELS_AND_ANNOTATIONS",
+    "14_LIGHTING_AND_CAMERAS",
+    "15_ANIMATION"
+  ]
+}

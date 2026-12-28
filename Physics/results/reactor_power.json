@@ -1,0 +1,144 @@
+{
+  "title": "Reactor and power conversion energy balance",
+  "model_class": "0-D energy balance (first-order); NOT a reactor physics analysis",
+  "equations": [
+    "P_thermal = P_electric / eta",
+    "P_waste = P_thermal - P_electric",
+    "P_net_available = P_electric - P_auxiliaries"
+  ],
+  "inputs": {
+    "P_thermal_kwth": 800.0,
+    "eta_reference": 0.25,
+    "P_aux_kwe": 19.3,
+    "EP_allocation_kwe": 170.0,
+    "source": "A-004, power_budget.csv"
+  },
+  "reference_case": {
+    "P_electric_gross_kwe": 200.0,
+    "P_waste_heat_kwth": 600.0,
+    "P_aux_kwe": 19.3,
+    "P_net_available_kwe": 180.7,
+    "P_ep_allocated_kwe": 170.0,
+    "P_spare_kwe": 10.7
+  },
+  "efficiency_sensitivity": [
+    {
+      "eta": 0.2,
+      "P_thermal_kwth": 800.0,
+      "P_electric_gross_kwe": 160.0,
+      "P_waste_heat_kwth": 640.0,
+      "P_aux_kwe": 19.3,
+      "P_net_available_kwe": 140.7,
+      "P_ep_allocated_kwe": 140.7,
+      "P_spare_kwe": 0.0,
+      "meets_200kwe_target": false
+    },
+    {
+      "eta": 0.25,
+      "P_thermal_kwth": 800.0,
+      "P_electric_gross_kwe": 200.0,
+      "P_waste_heat_kwth": 600.0,
+      "P_aux_kwe": 19.3,
+      "P_net_available_kwe": 180.7,
+      "P_ep_allocated_kwe": 170.0,
+      "P_spare_kwe": 10.7,
+      "meets_200kwe_target": true
+    },
+    {
+      "eta": 0.3,
+      "P_thermal_kwth": 800.0,
+      "P_electric_gross_kwe": 240.0,
+      "P_waste_heat_kwth": 560.0,
+      "P_aux_kwe": 19.3,
+      "P_net_available_kwe": 220.7,
+      "P_ep_allocated_kwe": 170.0,
+      "P_spare_kwe": 50.7,
+      "meets_200kwe_target": true
+    },
+    {
+      "eta": 0.35,
+      "P_thermal_kwth": 800.0,
+      "P_electric_gross_kwe": 280.0,
+      "P_waste_heat_kwth": 520.0,
+      "P_aux_kwe": 19.3,
+      "P_net_available_kwe": 260.7,
+      "P_ep_allocated_kwe": 170.0,
+      "P_spare_kwe": 90.7,
+      "meets_200kwe_target": true
+    },
+    {
+      "eta": 0.4,
+      "P_thermal_kwth": 800.0,
+      "P_electric_gross_kwe": 320.0,
+      "P_waste_heat_kwth": 480.0,
+      "P_aux_kwe": 19.3,
+      "P_net_available_kwe": 300.7,
+      "P_ep_allocated_kwe": 170.0,
+      "P_spare_kwe": 130.7,
+      "meets_200kwe_target": true
+    }
+  ],
+  "thermal_sizing": [
+    {
+      "P_electric_target_kwe": 50.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 250.0,
+        "eta_0.25": 200.0,
+        "eta_0.30": 166.7,
+        "eta_0.35": 142.9
+      }
+    },
+    {
+      "P_electric_target_kwe": 100.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 500.0,
+        "eta_0.25": 400.0,
+        "eta_0.30": 333.3,
+        "eta_0.35": 285.7
+      }
+    },
+    {
+      "P_electric_target_kwe": 150.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 750.0,
+        "eta_0.25": 600.0,
+        "eta_0.30": 500.0,
+        "eta_0.35": 428.6
+      }
+    },
+    {
+      "P_electric_target_kwe": 200.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 1000.0,
+        "eta_0.25": 800.0,
+        "eta_0.30": 666.7,
+        "eta_0.35": 571.4
+      }
+    },
+    {
+      "P_electric_target_kwe": 250.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 1250.0,
+        "eta_0.25": 1000.0,
+        "eta_0.30": 833.3,
+        "eta_0.35": 714.3
+      }
+    },
+    {
+      "P_electric_target_kwe": 300.0,
+      "P_thermal_required_kwth": {
+        "eta_0.20": 1500.0,
+        "eta_0.25": 1200.0,
+        "eta_0.30": 1000.0,
+        "eta_0.35": 857.1
+      }
+    }
+  ],
+  "limitations": [
+    "Reactor thermal power and efficiency are conceptual assumptions (A-004).",
+    "No neutronics, criticality, fuel geometry or decay heat model is included.",
+    "Brayton cycle part-load performance, recuperator effectiveness and radiator temperature coupling are not modelled. A validated Brayton code is required for real design.",
+    "Auxiliary load is assumed constant and independent of operating point."
+  ],
+  "confidence": "Low (inputs) / Medium (algebra)"
+}

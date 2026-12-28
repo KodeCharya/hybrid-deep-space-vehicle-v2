@@ -1,0 +1,82 @@
+HYBRID NUCLEAR-SOLAR DEEP SPACE VEHICLE - MODEL VALIDATION REPORT
+======================================================================
+
+[PASS] collection 01_MAIN_STRUCTURE exists -- 244 objects
+[PASS] collection 01_MAIN_STRUCTURE not empty
+[PASS] collection 02_REACTOR_ASSEMBLY exists -- 79 objects
+[PASS] collection 02_REACTOR_ASSEMBLY not empty
+[PASS] collection 03_RADIATOR_SYSTEM exists -- 50 objects
+[PASS] collection 03_RADIATOR_SYSTEM not empty
+[PASS] collection 04_SOLAR_ARRAYS exists -- 68 objects
+[PASS] collection 04_SOLAR_ARRAYS not empty
+[PASS] collection 05_PAYLOAD_MODULE exists -- 16 objects
+[PASS] collection 05_PAYLOAD_MODULE not empty
+[PASS] collection 06_AVIONICS exists -- 9 objects
+[PASS] collection 06_AVIONICS not empty
+[PASS] collection 07_ELECTRIC_PROPULSION exists -- 66 objects
+[PASS] collection 07_ELECTRIC_PROPULSION not empty
+[PASS] collection 08_NUCLEAR_THERMAL_PROPULSION exists -- 26 objects
+[PASS] collection 08_NUCLEAR_THERMAL_PROPULSION not empty
+[PASS] collection 09_POWER_SYSTEM exists -- 49 objects
+[PASS] collection 09_POWER_SYSTEM not empty
+[PASS] collection 10_THERMAL_SYSTEM exists -- 34 objects
+[PASS] collection 10_THERMAL_SYSTEM not empty
+[PASS] collection 11_STRUCTURAL_CONNECTIONS exists -- 28 objects
+[PASS] collection 11_STRUCTURAL_CONNECTIONS not empty
+[PASS] collection 12_ANTENNAS_AND_SENSORS exists -- 27 objects
+[PASS] collection 12_ANTENNAS_AND_SENSORS not empty
+[PASS] collection 13_LABELS_AND_ANNOTATIONS exists -- 41 objects
+[PASS] collection 13_LABELS_AND_ANNOTATIONS not empty
+[PASS] collection 14_LIGHTING_AND_CAMERAS exists -- 20 objects
+[PASS] collection 14_LIGHTING_AND_CAMERAS not empty
+[PASS] collection 15_ANIMATION exists -- 20 objects
+[PASS] collection 15_ANIMATION not empty
+[PASS] registry R-01 (Nuclear Reactor Module) present -- prefix R01_
+[PASS] registry SH-01 (Radiation Shielding Assembly) present -- prefix SH01_
+[PASS] registry PC-01 (Power Conversion System) present -- prefix PC01_
+[PASS] registry PCS-01 (Power Conditioning Electronics) present -- prefix PCS01_
+[PASS] registry TR-01 (Main Structural Truss) present -- prefix TR01_
+[PASS] registry RD-01 (Thermal Radiator Assembly) present -- prefix RD01_
+[PASS] registry SA-01 (Solar Array Assembly) present -- prefix SA01_
+[PASS] registry PB-01 (Payload Bus) present -- prefix PB01_
+[PASS] registry AV-01 (Avionics Module) present -- prefix AV01_
+[PASS] registry AN-01 (High-Gain Dish Antenna) present -- prefix AN01_
+[PASS] registry EP-01 (Electric Propulsion Assembly) present -- prefix EP01_
+[PASS] registry PT-01 (Electric Propellant Tank Set) present -- prefix PT01_
+[PASS] registry NTP-01 (Optional Nuclear Thermal Propulsion) present -- prefix NTP01_
+[PASS] registry ES-01 (Energy Storage System) present -- prefix ES01_
+[PASS] registry PM-01 (Power Management and Distribution) present -- prefix PM01_
+[PASS] registry SENS-01 (Star Trackers) present -- prefix SENS01_
+[PASS] registry SENS-02 (Optical Cameras) present -- prefix SENS02_
+[PASS] registry SENS-04 (LIDAR Sensor) present -- prefix SENS04_
+INFO mesh_objects=717 total_objects=777
+[PASS] radiator panel count = 24 (2 wings x 6 x 2) -- 24
+[PASS] solar cell segment count = 48 (4 wings x 4 x 3) -- 48
+[PASS] ion thruster bodies = 6 -- 6
+[PASS] Hall thruster bodies = 4 -- 4
+[PASS] solar wing empties = 4
+[PASS] radiator wing empties = 2
+[PASS] NTP collection hidden by default
+[PASS] labels collection hidden by default
+INFO radiator nominal area = 260.0 m2 (target 260.0 m2)
+[PASS] radiator area matches 260 m2 target -- 260.0 m2
+[PASS] radiator area follows article ratio (130 m2/100 kWe @200 kWe) -- 260.0 m2
+INFO structural bbox X[-29.25, 29.92] Y[-11.40, 11.40] Z[-2.79, 2.79] (660 meshes; antenna feed and exhaust direction indicators excluded)
+[PASS] overall structural length approx 58 m (design -29..+29 m) -- X span 59.17 m
+INFO X ranges: payload shell (-28.400001525878906, -22.0) (incl. caps (-28.774999618530273, -21.825000762939453)), truss longerons (-22.0, 22.0), shield (23.024999618530273, 23.57499885559082), reactor casing (24.0, 28.400001525878906), ion thrusters (28.544511795043945, 30.649999618530273)
+[PASS] payload bus is at the -X end (before truss) -- -22.00 <= -22.00 (interface cone mates into ring by 0.17 m)
+[PASS] reactor/shield at +X end (after truss) -- 23.02 >= 22.00
+[PASS] reactor casing aft of shield -- 24.00 > 23.57
+[PASS] ion thrusters forward of reactor casing -- 28.54 vs 28.40
+INFO radiator X(8.369999885559082, 21.6299991607666) Y(-11.40000057220459, 11.399999618530273); solar X(-19.0, -1.9999998807907104) Y(-4.394999980926514, 4.394999980926514)
+[PASS] radiator and solar wings do not overlap in X -- radiator min X 8.37 > solar max X -2.00
+[PASS] OpenSCAD sync OVERALL__TRUSS_LENGTH_M = 44000 mm -- found 44000
+[PASS] OpenSCAD sync RADIATOR__WING_LENGTH_X_M = 13000 mm -- found 13000
+[PASS] OpenSCAD sync RADIATOR__WING_SPAN_Y_M = 10000 mm -- found 10000
+[PASS] OpenSCAD sync REACTOR__CENTER_X_M = 26200 mm -- found 26200
+[PASS] OpenSCAD sync SOLAR__WING_LENGTH_X_M = 8000 mm -- found 8000
+[PASS] OpenSCAD sync PAYLOAD__CENTER_X_M = -25200 mm -- found -25200
+[PASS] Blender unit scale = metric 1.0
+[PASS] energy/engines/cameras: 15 cameras present
+
+RESULT: ALL CHECKS PASSED

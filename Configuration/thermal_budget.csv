@@ -1,0 +1,12 @@
+id,name,kw,loop
+HEAT-REACTOR,Reactor / power conversion waste heat (800 - 200),600.0,Main radiator loop
+HEAT-PMAD,PMAD conversion losses,4.0,Main radiator loop / cold plate
+HEAT-PUMPS,Primary and thermal loop pump heat,8.0,Main radiator loop
+HEAT-AVIONICS,Avionics electronics heat,1.5,Main radiator loop
+HEAT-COMMS,Communications electronics heat,0.8,Main radiator loop
+HEAT-PAYLOAD,Payload electronics heat,3.0,Main radiator loop
+HEAT-BATTERY,Battery charge/discharge losses,0.2,Main radiator loop
+HEAT-EP,Electric thruster waste heat (170 kWe in - 105.5 kW beam),64.5,Thruster-local rejection (separate from main loop)
+TOTAL-MAIN,Main radiator loop heat load,617.5,Main radiator loop
+TOTAL-EP,Thruster-local rejection,64.5,Thruster-local
+TOTAL-ALL,Total heat rejected,682.0,All

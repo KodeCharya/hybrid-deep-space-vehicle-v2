@@ -1,0 +1,111 @@
+{
+  "title": "Optional NTP module performance (separate configuration)",
+  "model_class": "High-level idealised performance calculator",
+  "equations": [
+    "F = mdot * v_e",
+    "Isp = F / (mdot * g0)",
+    "v_e = Isp * g0",
+    "dv = v_e * ln(m0 / mf)"
+  ],
+  "inputs": {
+    "module_dry_mass_kg": 2500.0,
+    "primary_vehicle_dry_with_margin_kg": 16303.8,
+    "tank_volume_m3": 7.24,
+    "lh2_density_kg_m3": 70.8,
+    "propellant_kg": 512.6,
+    "note": "NTP module is separate and excluded from primary wet mass. Not combined with EP."
+  },
+  "reference_case": {
+    "thrust_kN": 10.0,
+    "Isp_s": 900.0,
+    "ve_m_s": 8826.0,
+    "mdot_kg_s": 1.133,
+    "propellant_kg": 512.6,
+    "burn_duration_s": 452.4,
+    "total_impulse_Ns": 4524129.0,
+    "stack_wet_mass_kg": 19316.4,
+    "delta_v_m_s": 237.4,
+    "jet_power_MW": 44.13
+  },
+  "sensitivity": [
+    {
+      "thrust_kN": 10.0,
+      "Isp_s": 900.0,
+      "ve_m_s": 8826.0,
+      "mdot_kg_s": 1.133,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 452.4,
+      "total_impulse_Ns": 4524129.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 237.4,
+      "jet_power_MW": 44.13
+    },
+    {
+      "thrust_kN": 10.0,
+      "Isp_s": 800.0,
+      "ve_m_s": 7845.3,
+      "mdot_kg_s": 1.2746,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 402.1,
+      "total_impulse_Ns": 4021448.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 211.0,
+      "jet_power_MW": 39.23
+    },
+    {
+      "thrust_kN": 10.0,
+      "Isp_s": 1000.0,
+      "ve_m_s": 9806.6,
+      "mdot_kg_s": 1.0197,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 502.7,
+      "total_impulse_Ns": 5026810.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 263.8,
+      "jet_power_MW": 49.03
+    },
+    {
+      "thrust_kN": 25.0,
+      "Isp_s": 900.0,
+      "ve_m_s": 8826.0,
+      "mdot_kg_s": 2.8325,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 181.0,
+      "total_impulse_Ns": 4524129.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 237.4,
+      "jet_power_MW": 110.32
+    },
+    {
+      "thrust_kN": 50.0,
+      "Isp_s": 900.0,
+      "ve_m_s": 8826.0,
+      "mdot_kg_s": 5.6651,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 90.5,
+      "total_impulse_Ns": 4524129.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 237.4,
+      "jet_power_MW": 220.65
+    },
+    {
+      "thrust_kN": 100.0,
+      "Isp_s": 900.0,
+      "ve_m_s": 8826.0,
+      "mdot_kg_s": 11.3302,
+      "propellant_kg": 512.6,
+      "burn_duration_s": 45.2,
+      "total_impulse_Ns": 4524129.0,
+      "stack_wet_mass_kg": 19316.4,
+      "delta_v_m_s": 237.4,
+      "jet_power_MW": 441.3
+    }
+  ],
+  "limitations": [
+    "Thrust, Isp and tank assumptions are conceptual (A-016).",
+    "Jet power is a lower bound on reactor thermal power; no thermal-hydraulic engine model.",
+    "The 7.24 m3 tank holds only ~513 kg LH2, which gives a very small delta-v by itself; the optional module is shown as an architecture demonstrator only.",
+    "No reactor internals, fuel geometry, neutronics or operational procedures are generated."
+  ],
+  "confidence": "Low"
+}

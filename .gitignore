@@ -1,0 +1,11 @@
+# Backup archives duplicate repository content (local copies only)
+Backups/
+*.zip
+*.sha256
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender backup files
+*.blend1

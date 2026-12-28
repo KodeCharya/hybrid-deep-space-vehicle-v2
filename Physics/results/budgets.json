@@ -1,0 +1,255 @@
+{
+  "title": "Integrated mass, power and thermal budgets",
+  "model_class": "Budget reconciliation and rule-based consistency checks",
+  "mass_budget": {
+    "component_sum_kg": 13586.5,
+    "recorded_dry_kg": 13586.5,
+    "closure_delta_kg": 0.0,
+    "margin_kg": 2717.3,
+    "propellant_kg": 8000.0,
+    "wet_mass_kg": 24303.8,
+    "wet_mass_t": 24.3,
+    "reference_range_t": [
+      20.0,
+      50.0
+    ],
+    "within_range": true,
+    "position_in_range": 0.14,
+    "dry_mass_fraction": 0.671,
+    "propellant_fraction": 0.329,
+    "optional_ntp_excluded_kg": 2500.0
+  },
+  "power_budget": {
+    "reactor_gross_kwe": 200.0,
+    "auxiliaries_kwe": 19.3,
+    "net_available_for_propulsion_kwe": 180.7,
+    "ep_allocation_kwe": 170.0,
+    "spare_kwe": 10.7,
+    "residual_kwe": 0.0,
+    "ep_share_of_gross": 85.0,
+    "aux_share_of_gross": 9.7,
+    "spare_share_of_gross": 5.3,
+    "checks": {
+      "balance_closes": true,
+      "net_covers_ep": true,
+      "aux_below_10pct": true
+    },
+    "solar_note": "30 kWe solar nominal is a 1 AU BOL supplement and is NOT included in the 200 kWe reactor balance. At Jupiter the array gives about 1.2 kWe."
+  },
+  "thermal_budget": {
+    "main_loop_kw": 617.5,
+    "ep_local_kw": 64.5,
+    "total_rejected_kw": 682.0,
+    "heat_load_sum_kw": 682.0,
+    "closure_delta_kw": 0.0,
+    "share_of_reactor_heat_pct": 77.2,
+    "checks": {
+      "balance_closes": true
+    }
+  },
+  "centre_of_mass": {
+    "total_included_mass_kg": 24303.8,
+    "com_m": [
+      13.156,
+      0.0,
+      -0.029
+    ],
+    "com_note": "Point-mass approximation, wet mass with margin. Component own inertia neglected.",
+    "inertia_tensor_kg_m2": [
+      [
+        2327.4,
+        134.9,
+        -7406.9
+      ],
+      [
+        134.9,
+        4586371.1,
+        -7.3
+      ],
+      [
+        -7406.9,
+        -7.3,
+        4584045.5
+      ]
+    ],
+    "inertia_principal_diag_kg_m2": [
+      2327.4,
+      4586371.1,
+      4584045.5
+    ],
+    "mass_along_x": [
+      {
+        "x_center": -29.0,
+        "mass_kg": 150.0
+      },
+      {
+        "x_center": -27.0,
+        "mass_kg": 12.0
+      },
+      {
+        "x_center": -25.0,
+        "mass_kg": 1214.0
+      },
+      {
+        "x_center": -23.0,
+        "mass_kg": 174.0
+      },
+      {
+        "x_center": -21.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -19.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -17.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -15.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -13.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -11.0,
+        "mass_kg": 403.2
+      },
+      {
+        "x_center": -9.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -7.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": -5.0,
+        "mass_kg": 150.0
+      },
+      {
+        "x_center": -3.0,
+        "mass_kg": 180.0
+      },
+      {
+        "x_center": -1.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 1.0,
+        "mass_kg": 4200.6
+      },
+      {
+        "x_center": 3.0,
+        "mass_kg": 320.0
+      },
+      {
+        "x_center": 5.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 7.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 9.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 11.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 13.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 15.0,
+        "mass_kg": 2340.0
+      },
+      {
+        "x_center": 17.0,
+        "mass_kg": 280.0
+      },
+      {
+        "x_center": 19.0,
+        "mass_kg": 8480.0
+      },
+      {
+        "x_center": 21.0,
+        "mass_kg": 480.0
+      },
+      {
+        "x_center": 23.0,
+        "mass_kg": 3200.0
+      },
+      {
+        "x_center": 25.0,
+        "mass_kg": 0.0
+      },
+      {
+        "x_center": 27.0,
+        "mass_kg": 2200.0
+      },
+      {
+        "x_center": 29.0,
+        "mass_kg": 520.0
+      }
+    ]
+  },
+  "consistency_checks": [
+    {
+      "severity": "INFO",
+      "id": "INC-MASS-RANGE",
+      "text": "Wet mass 24.30 t is within the 20-50 t reference range (14% of range)."
+    },
+    {
+      "severity": "INFO",
+      "id": "INC-POWER-EP",
+      "text": "Power balance closes: 200.0 gross = 19.3 aux + 170.0 EP + 10.7 spare kWe."
+    },
+    {
+      "severity": "WARNING",
+      "id": "INC-SOLAR-OUTER",
+      "text": "Solar array 30 kWe applies at 1 AU only. At Jupiter it is ~1.2 kWe; do not include solar power in outer-planet power margin."
+    },
+    {
+      "severity": "WARNING",
+      "id": "INC-RADIATOR-ONESIDED",
+      "text": "Radiator 260 m2 at 500 K has 2.28x margin if two-sided, but 1.14x if effectively one-sided. One-sided radiation with 20% margin needs 273 m2."
+    },
+    {
+      "severity": "WARNING",
+      "id": "INC-COOLANT-TEMP",
+      "text": "Coolant inlet 600-620 K is above a 500 K radiator surface; the loop inlet temperature must be reduced or the radiator temperature raised."
+    },
+    {
+      "severity": "WARNING",
+      "id": "INC-NTP-MASS",
+      "text": "Optional NTP module (2500 kg) is excluded from the primary mass budget; it cannot be added without re-opening the mass margin."
+    },
+    {
+      "severity": "WARNING",
+      "id": "INC-CONFIDENCE",
+      "text": "Most component masses and all temperatures are low-confidence assumptions; mass and thermal closure are only as good as those assumptions."
+    }
+  ],
+  "component_confidence_counts": {
+    "Low": 16,
+    "Medium": 4
+  },
+  "mass_class_counts": {
+    "ASSUMPTION": 16,
+    "CALCULATED": 1,
+    "LITERATURE": 3
+  },
+  "limitations": [
+    "Mass values are dominated by low-confidence conceptual estimates. This is a bookkeeping closure, not a validated mass properties analysis.",
+    "No detailed structural mass (brackets, bolts, harness routing) is estimated beyond lumped allowances.",
+    "Point-mass CoM and inertia neglect component own inertia."
+  ],
+  "confidence": "Medium (bookkeeping) / Low (input masses)"
+}

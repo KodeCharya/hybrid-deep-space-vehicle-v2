@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "note": "Assumption register. Confidence: High/Medium/Low."
+  },
+  "assumptions": [
+    {
+      "id": "A-001",
+      "text": "Gross mass reference range 20-50 t; nominal wet mass target 24.3 t.",
+      "value": "20000-50000",
+      "unit": "kg",
+      "category": "requirement",
+      "source": "Article (KodeCharya)",
+      "confidence": "High",
+      "validation": "Mass budget reconciliation (Physics/budgets.py)"
+    },
+    {
+      "id": "A-002",
+      "text": "Reactor electrical output range 50-300 kWe; reference point 200 kWe gross.",
+      "value": 200.0,
+      "unit": "kWe",
+      "category": "requirement",
+      "source": "Article",
+      "confidence": "High",
+      "validation": "Power budget closure"
+    },
+    {
+      "id": "A-003",
+      "text": "Radiator reference ratio about 130 m2 per 100 kWe at 500 K.",
+      "value": 130.0,
+      "unit": "m2/100kWe",
+      "category": "requirement",
+      "source": "Article",
+      "confidence": "Medium",
+      "validation": "Stefan-Boltzmann recalculation (Physics/thermal_radiator.py)"
+    },
+    {
+      "id": "A-004",
+      "text": "Nominal reactor thermal power 800 kWth and gross conversion efficiency 20-35% (reference 25%).",
+      "value": 0.25,
+      "unit": "-",
+      "category": "assumption",
+      "source": "Conceptual energy balance",
+      "confidence": "Low",
+      "validation": "Efficiency sensitivity study; requires Brayton cycle specialist model"
+    },
+    {
+      "id": "A-005",
+      "text": "Reactor module dry mass 2200 kg (vessel, reflector housing, support structure).",
+      "value": 2200.0,
+      "unit": "kg",
+      "category": "assumption",
+      "source": "Conceptual estimate",
+      "confidence": "Low",
+      "validation": "Would need reactor vendor mass data"
+    },
+    {
+      "id": "A-006",
+      "text": "Radiation shield mass 1800 kg (conceptual dense shield disc, 5.2 m diameter).",
+      "value": 1800.0,
+      "unit": "kg",
+      "category": "assumption",
+      "source": "Conceptual estimate",
+      "confidence": "Low",
+      "validation": "Would need neutron/gamma transport and shield material data"
+    },
+    {
+      "id": "A-007",
+      "text": "Power conversion mass 350 kg per unit (4 units incl. turbo-alternator).",
+      "value": 350.0,
+      "unit": "kg",
+      "category": "assumption",
+      "source": "Conceptual estimate",
+      "confidence": "Low",
+      "validation": "Brayton component vendor data"
+    },
+    {
+      "id": "A-008",
+      "text": "Radiator areal mass 9 kg/m2 including heat pipes, headers and coating.",
+      "value": 9.0,
+      "unit": "kg/m2",
+      "category": "literature",
+      "source": "Typical space radiator range 5-15 kg/m2",
+      "confidence": "Medium",
+      "validation": "Hardware survey"
+    },
+    {
+      "id": "A-009",
+      "text": "Truss mass 650 kg (560 kg computed from FE element geometry + 90 kg fittings).",
+      "value": 650.0,
+      "unit": "kg",
+      "category": "calculated",
+      "source": "Physics/structural_fe.py geometry",
+      "confidence": "Medium",
+      "validation": "FE element geometry, independent mass check"
+    },
+    {
+      "id": "A-010",
+      "text": "Solar array areal mass 4.2 kg/m2 (96 m2 total, 4 wings).",
+      "value": 4.2,
+      "unit": "kg/m2",
+      "category": "literature",
+      "source": "Typical rigid deployable array range 3-6 kg/m2",
+      "confidence": "Medium",
+      "validation": "Array vendor data"
+    },
+    {
+      "id": "A-011",
+      "text": "Payload bus and instruments mass 1200 kg.",
+      "value": 1200.0,
+      "unit": "kg",
+      "category": "assumption",
+      "source": "Conceptual estimate",
+      "confidence": "Low",
+      "validation": "Payload definition not fixed"
+    },
+    {
+      "id": "A-012",
+      "text": "Battery specific energy 120 Wh/kg at pack level (100 kWh -> 833 kg).",
+      "value": 120.0,
+      "unit": "Wh/kg",
+      "category": "literature",
+      "source": "Li-ion space cell range 100-175 Wh/kg",
+      "confidence": "Medium",
+      "validation": "Cell vendor data"
+    },
+    {
+      "id": "A-013",
+      "text": "Xenon storage density 1130 kg/m3 (2000 kg per 1.77 m3 tank).",
+      "value": 1130.0,
+      "unit": "kg/m3",
+      "category": "assumption",
+      "source": "Supercritical Xe storage estimate",
+      "confidence": "Low",
+      "validation": "Tank pressure/temperature design needed"
+    },
+    {
+      "id": "A-014",
+      "text": "Ion thruster efficiency 0.65 at Isp 3000 s; Hall thruster efficiency 0.55 at Isp 1800 s.",
+      "value": "0.65 / 0.55",
+      "unit": "-",
+      "category": "assumption",
+      "source": "Within published thruster ranges",
+      "confidence": "Low",
+      "validation": "Generic model, not a qualified thruster"
+    },
+    {
+      "id": "A-015",
+      "text": "EP power allocation: 6 ion x 20 kWe + 4 Hall x 12.5 kWe = 170 kWe.",
+      "value": 170.0,
+      "unit": "kWe",
+      "category": "assumption",
+      "source": "Conceptual allocation",
+      "confidence": "Low",
+      "validation": "Power budget"
+    },
+    {
+      "id": "A-016",
+      "text": "Optional NTP module: separate engine, 10 kN thrust, Isp 900 s, 7.24 m3 LH2 tank (512 kg).",
+      "value": "10 kN / 900 s",
+      "unit": "-",
+      "category": "assumption",
+      "source": "Conceptual NTR-class estimate",
+      "confidence": "Low",
+      "validation": "Separate propulsion architecture, not combined with EP"
+    },
+    {
+      "id": "A-017",
+      "text": "Structural load case: 1.0 g axial at reactor-end mass plus 0.2 g lateral.",
+      "value": "1.0 g / 0.2 g",
+      "unit": "g",
+      "category": "assumption",
+      "source": "Conceptual handling limit case",
+      "confidence": "Low",
+      "validation": "Linear-elastic bar FE (Physics/structural_fe.py)"
+    },
+    {
+      "id": "A-018",
+      "text": "Radiator surface emissivity 0.90, view factor 0.85, two-sided radiation, T_space 3 K.",
+      "value": "0.90 / 0.85",
+      "unit": "-",
+      "category": "literature",
+      "source": "Typical coated radiator surface",
+      "confidence": "Medium",
+      "validation": "Thermal model sensitivity"
+    },
+    {
+      "id": "A-019",
+      "text": "Mission case: start in circular 1 AU heliocentric orbit, tangential low thrust, no gravity assists.",
+      "value": "1 AU circular",
+      "unit": "-",
+      "category": "assumption",
+      "source": "Conceptual mission case",
+      "confidence": "Low",
+      "validation": "Planar spiral ODE integration (Simulation/mission_simulation.py)"
+    },
+    {
+      "id": "A-020",
+      "text": "Battery depth of discharge 80%, round-trip efficiency 0.90, emergency reserve 20 kWh.",
+      "value": "80% / 0.90",
+      "unit": "-",
+      "category": "assumption",
+      "source": "Conceptual EPS design",
+      "confidence": "Low",
+      "validation": "Energy storage calculation"
+    },
+    {
+      "id": "A-021",
+      "text": "Solar cell efficiency 30%, packing factor 0.90, degradation 2.5%/yr, wiring losses 5%, BOL.",
+      "value": "0.30",
+      "unit": "-",
+      "category": "assumption",
+      "source": "Typical III-V multi-junction range",
+      "confidence": "Medium",
+      "validation": "Solar power model at several distances"
+    },
+    {
+      "id": "A-022",
+      "text": "Component operating temperature windows are conceptual (e.g. PC 600-900 K, radiator 400-600 K).",
+      "value": "see components",
+      "unit": "K",
+      "category": "assumption",
+      "source": "Conceptual estimate",
+      "confidence": "Low",
+      "validation": "Thermal control specialist review required"
+    },
+    {
+      "id": "A-023",
+      "text": "Dry mass margin 20% on dry mass (conceptual system margin).",
+      "value": 0.2,
+      "unit": "-",
+      "category": "assumption",
+      "source": "Conceptual margin policy",
+      "confidence": "Medium",
+      "validation": "Mass budget report"
+    },
+    {
+      "id": "A-024",
+      "text": "Electric propellant load 8000 kg Xenon (4 tanks x 2000 kg).",
+      "value": 8000.0,
+      "unit": "kg",
+      "category": "assumption",
+      "source": "Conceptual propellant allocation",
+      "confidence": "Low",
+      "validation": "Mission simulation propellant budget"
+    },
+    {
+      "id": "A-025",
+      "text": "Primary DC bus voltage 600-1000 VDC (design window, 800 VDC reference).",
+      "value": 800.0,
+      "unit": "VDC",
+      "category": "assumption",
+      "source": "Conceptual PMAD architecture",
+      "confidence": "Low",
+      "validation": "PMAD design review, not built"
+    },
+    {
+      "id": "A-026",
+      "text": "Radiator loop coolant flow 2.2 kg/s (water-glycol or liquid metal alternative) at 620 K inlet.",
+      "value": 2.2,
+      "unit": "kg/s",
+      "category": "assumption",
+      "source": "First-order heat transport estimate",
+      "confidence": "Low",
+      "validation": "Heat transport check in thermal model"
+    }
+  ]
+}

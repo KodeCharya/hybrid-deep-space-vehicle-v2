@@ -1,0 +1,141 @@
+{
+  "title": "Solar array and battery model",
+  "model_class": "Algebraic first-order model with conceptual parameters",
+  "equations": [
+    "S(r) = S0 / r_AU^2 with S0 = 1361 W/m2",
+    "P = S * A * eta_cell * packing * degradation * losses * cos(theta)",
+    "E_usable = E_nom * DOD",
+    "t_endurance = E_usable * RTE / P_load"
+  ],
+  "inputs": {
+    "area_m2": 96.0,
+    "cell_efficiency": 0.3,
+    "packing_factor": 0.9,
+    "wiring_loss_factor": 0.95,
+    "degradation_per_year": 0.025,
+    "mission_years": 5.0,
+    "source": "A-021, A-010; Geometry from spacecraft_parameters.json"
+  },
+  "distance_cases": [
+    {
+      "location": "Earth 1.0 AU",
+      "r_au": 1.0,
+      "irradiance_w_m2": 1361.0,
+      "power_bol_kwe": 33.513,
+      "power_eol_5y_kwe": 29.324,
+      "fraction_of_1au": 1.0
+    },
+    {
+      "location": "Mars 1.524 AU",
+      "r_au": 1.524,
+      "irradiance_w_m2": 585.99,
+      "power_bol_kwe": 14.429,
+      "power_eol_5y_kwe": 12.626,
+      "fraction_of_1au": 0.4306
+    },
+    {
+      "location": "Ceres 2.77 AU",
+      "r_au": 2.77,
+      "irradiance_w_m2": 177.38,
+      "power_bol_kwe": 4.368,
+      "power_eol_5y_kwe": 3.822,
+      "fraction_of_1au": 0.1303
+    },
+    {
+      "location": "Jupiter 5.204 AU",
+      "r_au": 5.204,
+      "irradiance_w_m2": 50.26,
+      "power_bol_kwe": 1.237,
+      "power_eol_5y_kwe": 1.083,
+      "fraction_of_1au": 0.0369
+    },
+    {
+      "location": "Saturn 9.58 AU",
+      "r_au": 9.58,
+      "irradiance_w_m2": 14.83,
+      "power_bol_kwe": 0.365,
+      "power_eol_5y_kwe": 0.32,
+      "fraction_of_1au": 0.0109
+    },
+    {
+      "location": "Uranus 19.2 AU",
+      "r_au": 19.2,
+      "irradiance_w_m2": 3.69,
+      "power_bol_kwe": 0.091,
+      "power_eol_5y_kwe": 0.08,
+      "fraction_of_1au": 0.0027
+    },
+    {
+      "location": "Neptune 30.1 AU",
+      "r_au": 30.1,
+      "irradiance_w_m2": 1.5,
+      "power_bol_kwe": 0.037,
+      "power_eol_5y_kwe": 0.032,
+      "fraction_of_1au": 0.0011
+    }
+  ],
+  "pointing_cases": [
+    {
+      "theta_deg": 0.0,
+      "cos_theta": 1.0,
+      "power_eol_kwe": 29.32
+    },
+    {
+      "theta_deg": 15.0,
+      "cos_theta": 0.9659,
+      "power_eol_kwe": 28.32
+    },
+    {
+      "theta_deg": 30.0,
+      "cos_theta": 0.866,
+      "power_eol_kwe": 25.4
+    },
+    {
+      "theta_deg": 45.0,
+      "cos_theta": 0.7071,
+      "power_eol_kwe": 20.74
+    },
+    {
+      "theta_deg": 60.0,
+      "cos_theta": 0.5,
+      "power_eol_kwe": 14.66
+    }
+  ],
+  "battery": {
+    "nominal_capacity_kwh": 100.0,
+    "depth_of_discharge": 0.8,
+    "usable_energy_kwh": 80.0,
+    "round_trip_efficiency": 0.9,
+    "delivered_energy_kwh": 72.0,
+    "specific_energy_wh_kg": 120.0,
+    "mass_kg": 833.3,
+    "max_charge_power_kw": 20.0,
+    "min_charge_time_h": 4.0,
+    "critical_load_kw": 2.3,
+    "critical_endurance_h": 31.3,
+    "emergency_reserve_kwh": 20.0,
+    "reserve_endurance_h": 7.8,
+    "full_load_endurance_h": 3.73,
+    "note": "Critical load = avionics 1.5 kW + average comms 0.8 kW. Full load = 19.3 kW auxiliaries."
+  },
+  "consistency": {
+    "configured_nominal_kwe": 30.0,
+    "calculated_bol_1au_kwe": 33.51,
+    "calculated_eol_5y_1au_kwe": 29.32,
+    "comment": "Configured 30 kWe lies between BOL (33.5 kWe) and EOL (29.3 kWe) 1 AU values."
+  },
+  "findings": [
+    "Solar output at 1 AU is 33.5 kWe BOL and 29.3 kWe after 5 years.",
+    "At Jupiter (5.204 AU) the array gives only 1.24 kWe BOL (3.7% of 1 AU).",
+    "At Saturn (9.58 AU) output is 0.365 kWe; solar power is negligible for outer-planet operation.",
+    "Solar power must not be counted as available at outer-planet distances; it is a 1 AU / inner-system supplement.",
+    "Battery provides 80 kWh usable (72 kWh delivered) and about 31.3 h at the critical load."
+  ],
+  "limitations": [
+    "Cell efficiency, packing and degradation are assumptions (A-021).",
+    "No launch vibration, radiation degradation model beyond linear yearly factor, or temperature-dependent cell model is included.",
+    "No shadowing analysis from the spacecraft body or radiators (cos(theta) only).",
+    "Battery model is energy-based, not an electro-thermal cell model."
+  ],
+  "confidence": "Medium (model) / Low (inputs)"
+}

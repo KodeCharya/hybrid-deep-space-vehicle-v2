@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "units": "SI",
+    "axis_convention": "+X reactor/propulsion end, -X payload/avionics end, Y lateral, Z vertical",
+    "note": "Interface definitions are conceptual. No ICD-controlled hardware exists."
+  },
+  "electrical": [
+    {
+      "id": "EI-01",
+      "from_component": "PC-01",
+      "to_component": "PCS-01",
+      "type": "AC power",
+      "power_kwe": 200.0,
+      "voltage_vdc": null,
+      "cables": 4,
+      "connectors": "4 x HV feedthrough",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-02",
+      "from_component": "PCS-01",
+      "to_component": "PM-01",
+      "type": "HV DC bus",
+      "power_kwe": 200.0,
+      "voltage_vdc": 800.0,
+      "cables": 2,
+      "connectors": "Bus bars + connectors",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-03",
+      "from_component": "PM-01",
+      "to_component": "EP-01",
+      "type": "HV DC thruster feed",
+      "power_kwe": 170.0,
+      "voltage_vdc": 800.0,
+      "cables": 4,
+      "connectors": "PPU input connectors",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-04",
+      "from_component": "SA-01",
+      "to_component": "PM-01",
+      "type": "Solar array DC input",
+      "power_kwe": 30.0,
+      "voltage_vdc": 150.0,
+      "cables": 2,
+      "connectors": "SADA slip ring + harness",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-05",
+      "from_component": "PM-01",
+      "to_component": "ES-01",
+      "type": "Battery bus (bidirectional)",
+      "power_kwe": 20.0,
+      "voltage_vdc": 800.0,
+      "cables": 2,
+      "connectors": "Battery contactor box",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-06",
+      "from_component": "PM-01",
+      "to_component": "AV-01",
+      "type": "Housekeeping DC",
+      "power_kwe": 1.5,
+      "voltage_vdc": 28.0,
+      "cables": 2,
+      "connectors": "Redundant connectors",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-07",
+      "from_component": "PM-01",
+      "to_component": "AN-01",
+      "type": "Communications DC",
+      "power_kwe": 2.5,
+      "voltage_vdc": 28.0,
+      "cables": 2,
+      "connectors": "RF amplifier feed",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-08",
+      "from_component": "PM-01",
+      "to_component": "TH-01",
+      "type": "Pump auxiliary DC",
+      "power_kwe": 8.0,
+      "voltage_vdc": 270.0,
+      "cables": 2,
+      "connectors": "Pump motor controllers",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-09",
+      "from_component": "PM-01",
+      "to_component": "PB-01",
+      "type": "Payload DC",
+      "power_kwe": 3.0,
+      "voltage_vdc": 28.0,
+      "cables": 2,
+      "connectors": "Payload junction box",
+      "status": "conceptual"
+    },
+    {
+      "id": "EI-10",
+      "from_component": "AV-01",
+      "to_component": "EP-01",
+      "type": "Throttle / command data",
+      "power_kwe": 0.0,
+      "voltage_vdc": null,
+      "cables": 1,
+      "connectors": "Data bus",
+      "status": "conceptual"
+    }
+  ],
+  "mechanical": [
+    {
+      "id": "MI-01",
+      "a": "R-01",
+      "b": "TR-01",
+      "type": "Bolted ring interface",
+      "location_m": [
+        22.0,
+        0.0,
+        0.0
+      ],
+      "fasteners": "Ring flange + struts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-02",
+      "a": "SH-01",
+      "b": "TR-01",
+      "type": "Strut interface",
+      "location_m": [
+        23.0,
+        0.0,
+        0.0
+      ],
+      "fasteners": "8 struts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-03",
+      "a": "PC-01",
+      "b": "R-01",
+      "type": "Support frame + loop",
+      "location_m": [
+        22.0,
+        0.0,
+        0.0
+      ],
+      "fasteners": "4 converter mounts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-04",
+      "a": "RD-01",
+      "b": "TR-01",
+      "type": "Bracket + hinge",
+      "location_m": [
+        15.0,
+        1.15,
+        0.0
+      ],
+      "fasteners": "5 brackets per side",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-05",
+      "a": "SA-01",
+      "b": "TR-01",
+      "type": "Rotary drive (SADA) + bracket",
+      "location_m": [
+        -10.5,
+        1.15,
+        0.0
+      ],
+      "fasteners": "4 wing mounts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-06",
+      "a": "PB-01",
+      "b": "TR-01",
+      "type": "Ring interface",
+      "location_m": [
+        -22.0,
+        0.0,
+        0.0
+      ],
+      "fasteners": "16 bolts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-07",
+      "a": "EP-01",
+      "b": "TR-01",
+      "type": "Thrust frame struts",
+      "location_m": [
+        28.6,
+        0.0,
+        0.0
+      ],
+      "fasteners": "6 struts",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-08",
+      "a": "PT-01",
+      "b": "TR-01",
+      "type": "Tank saddle frames",
+      "location_m": [
+        19.9,
+        0.0,
+        0.0
+      ],
+      "fasteners": "2 frames per tank",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-09",
+      "a": "PM-01",
+      "b": "TR-01",
+      "type": "Equipment mounting plate",
+      "location_m": [
+        -2.8,
+        0.0,
+        1.45
+      ],
+      "fasteners": "Bolted plate",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-10",
+      "a": "ES-01",
+      "b": "TR-01",
+      "type": "Lower mounting rail",
+      "location_m": [
+        0.3,
+        0.0,
+        -1.45
+      ],
+      "fasteners": "Bolted clamps",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-11",
+      "a": "AN-01",
+      "b": "PB-01",
+      "type": "Gimbal mount",
+      "location_m": [
+        -28.9,
+        0.0,
+        0.0
+      ],
+      "fasteners": "Gimbal bearing ring",
+      "status": "conceptual"
+    },
+    {
+      "id": "MI-12",
+      "a": "NTP-01",
+      "b": "TR-01",
+      "type": "Separate optional interface",
+      "location_m": [
+        30.1,
+        0.0,
+        0.0
+      ],
+      "fasteners": "Not combined with EP configuration",
+      "status": "conceptual"
+    }
+  ],
+  "fluid": [
+    {
+      "id": "FI-01",
+      "loop": "Primary reactor loop",
+      "fluid": "Conceptual liquid metal / gas coolant",
+      "from_component": "R-01",
+      "to_component": "PC-01",
+      "temp_hot_k": 1200.0,
+      "temp_cold_k": 900.0,
+      "flow_note": "Not modelled; energy balance only",
+      "status": "conceptual"
+    },
+    {
+      "id": "FI-02",
+      "loop": "Secondary heat rejection loop",
+      "fluid": "Conceptual coolant (placeholder cp = 2400 J/kg/K)",
+      "from_component": "PC-01",
+      "to_component": "RD-01",
+      "temp_hot_k": 620.0,
+      "temp_cold_k": 500.0,
+      "flow_kg_s": 2.2,
+      "status": "conceptual"
+    },
+    {
+      "id": "FI-03",
+      "loop": "Xenon feed",
+      "fluid": "Xenon",
+      "from_component": "PT-01",
+      "to_component": "EP-01",
+      "pressure_note": "Low pressure feed; not sized",
+      "status": "conceptual"
+    },
+    {
+      "id": "FI-04",
+      "loop": "NTP hydrogen feed (optional)",
+      "fluid": "Liquid hydrogen",
+      "from_component": "NTP-01 tank",
+      "to_component": "NTP-01 engine",
+      "mass_kg": 512.0,
+      "status": "conceptual"
+    }
+  ]
+}

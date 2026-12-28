@@ -1,0 +1,24 @@
+id,name,subsystem,qty,unit_mass_kg,total_mass_kg,mass_source,confidence
+R-01,Nuclear Reactor Module,Nuclear power,1,2200.0,2200.0,ASSUMPTION A-005,Low
+SH-01,Radiation Shielding Assembly,Nuclear power,1,1800.0,1800.0,ASSUMPTION A-006,Low
+PC-01,Power Conversion System (Brayton units),Nuclear power,4,350.0,1400.0,ASSUMPTION A-007 (350 kg/unit),Low
+PCS-01,Power Conditioning Electronics,Electrical power,4,120.0,480.0,ASSUMPTION (120 kg/box),Low
+TR-01,Main Structural Truss,Structure,1,650.0,650.0,CALCULATED A-009,Medium
+RD-01,Thermal Radiator Assembly,Thermal,1,2340.0,2340.0,LITERATURE A-008 x 260 m2,Medium
+TH-01,Thermal Control Loop Hardware,Thermal,1,280.0,280.0,"ASSUMPTION (pumps, HX, accumulators, pipes)",Low
+SA-01,Solar Array Assembly,Electrical power,4,100.8,403.2,LITERATURE A-010 x 96 m2,Medium
+PB-01,Payload Bus and Instruments,Payload,1,1200.0,1200.0,ASSUMPTION A-011,Low
+AV-01,Avionics Module,Avionics,4,40.0,160.0,ASSUMPTION (40 kg/module),Low
+AN-01,Antennas and Communications,Communications,1,150.0,150.0,ASSUMPTION (HGA + LGA set),Low
+SENS-01,Star Trackers,Sensors,2,7.0,14.0,ASSUMPTION,Low
+SENS-02,Optical Cameras,Sensors,2,6.0,12.0,ASSUMPTION,Low
+SENS-04,LIDAR Sensor,Sensors,1,14.0,14.0,ASSUMPTION,Low
+EP-01,Electric Propulsion Assembly,Electric propulsion,1,520.0,520.0,ASSUMPTION (thrusters + PPU + frame),Low
+PT-01,Electric Propellant Tank Set,Electric propulsion,4,120.0,480.0,ASSUMPTION (120 kg/tank),Low
+PM-01,Power Management and Distribution,Electrical power,3,60.0,180.0,ASSUMPTION (60 kg/box),Low
+ES-01,Energy Storage System,Electrical power,4,208.32,833.3,LITERATURE A-012 (100 kWh / 120 Wh/kg),Medium
+HAR-01,Harness and Electrical Conduits,Electrical power,1,320.0,320.0,ASSUMPTION (approx. 4% of dry mass),Low
+MLI-01,Thermal Blankets and Insulation,Thermal,1,150.0,150.0,ASSUMPTION,Low
+MARGIN,Dry mass margin 20%,Margin,1,2717.3,2717.3,ASSUMPTION A-023,Medium
+GEN-01,Xenon propellant load,Electric propulsion,1,8000.0,8000.0,ASSUMPTION A-024,Low
+TOTAL,WET MASS,Total,,,24303.8,Sum,

@@ -1,0 +1,16 @@
+category,id,name,kwe,source
+GENERATION,R-01,Reactor gross electric output,200.0,P_th 800 kWth x 0.25 (A-004)
+GENERATION,SA-01,Solar array output at 1 AU (BOL),30.0,Physics/solar_battery.py
+CONSUMPTION,AUX-PUMP-PRIMARY,Primary coolant pumps (PC-01 loop),6.0,assumption
+CONSUMPTION,AUX-PUMP-THERMAL,Thermal control loop pumps (TH-01),2.0,TH-01
+CONSUMPTION,AV-01,Avionics,1.5,AV-01
+CONSUMPTION,AN-01,Communications (average; 2.5 kWe downlink peak),0.8,AN-01
+CONSUMPTION,PB-01,Payload instruments,3.0,PB-01
+CONSUMPTION,ES-01-CHG,Battery charging allowance,2.0,ES-01
+CONSUMPTION,PM-01-LOSS,PMAD conversion losses (2% of 200 kWe),4.0,PM-01
+CONSUMPTION,EP-ION,Ion thruster cluster (6 x 20 kWe),120.0,A-015
+CONSUMPTION,EP-HALL,Hall thruster cluster (4 x 12.5 kWe),50.0,A-015
+SUMMARY,AUX-TOTAL,Auxiliaries total (excl. EP),19.3,Sum of auxiliaries
+SUMMARY,EP-TOTAL,EP allocation,170.0,Sum of EP
+SUMMARY,NET-EP,Net available for propulsion (gross - aux),180.7,Derived
+SUMMARY,SPARE,Unallocated margin (net avail. - EP alloc.),10.7,Derived

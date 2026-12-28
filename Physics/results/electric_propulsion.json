@@ -1,0 +1,197 @@
+{
+  "title": "Electric propulsion performance",
+  "model_class": "Physics-based performance calculator (algebraic); conceptual thrusters",
+  "equations": [
+    "F = 2 * eta * P / v_e",
+    "v_e = Isp * g0",
+    "mdot = F / v_e",
+    "dv = v_e * ln(m0 / mf)"
+  ],
+  "inputs": {
+    "P_allocation_kwe": 170.0,
+    "wet_mass_kg": 24303.8,
+    "propellant_kg": 8000.0,
+    "source": "A-014, A-015, A-024"
+  },
+  "reference": {
+    "cluster": [
+      {
+        "name": "Ion thruster cluster",
+        "count": 6,
+        "P_each_kwe": 20.0,
+        "eta": 0.65,
+        "Isp_s": 3000.0,
+        "ve_m_s": 29419.9,
+        "thrust_each_N": 0.8838,
+        "mdot_each_kg_s": 3e-05,
+        "P_total_kwe": 120.0,
+        "thrust_total_N": 5.3025,
+        "mdot_total_kg_s": 0.0001802
+      },
+      {
+        "name": "Hall thruster cluster",
+        "count": 4,
+        "P_each_kwe": 12.5,
+        "eta": 0.55,
+        "Isp_s": 1800.0,
+        "ve_m_s": 17652.0,
+        "thrust_each_N": 0.7789,
+        "mdot_each_kg_s": 4.41e-05,
+        "P_total_kwe": 50.0,
+        "thrust_total_N": 3.1158,
+        "mdot_total_kg_s": 0.0001765
+      }
+    ],
+    "total_P_kwe": 170.0,
+    "total_thrust_N": 8.4183,
+    "total_mdot_kg_s": 0.0003567,
+    "total_mdot_kg_per_day": 30.82,
+    "effective_ve_m_s": 23597.4,
+    "effective_Isp_s": 2406.3,
+    "wet_mass_kg": 24303.8,
+    "dry_mass_with_margin_kg": 16303.8,
+    "propellant_kg": 8000.0,
+    "burn_duration_s": 22424760.0,
+    "burn_duration_days": 259.5,
+    "total_impulse_Ns": 188778895.0,
+    "delta_v_m_s": 9420.9,
+    "initial_acceleration_m_s2": 0.000346,
+    "initial_acceleration_mg": 0.035
+  },
+  "single_technology_vs_power": [
+    {
+      "P_kwe": 100.0,
+      "ion_thrust_N": 4.419,
+      "ion_mdot_kg_s": 0.0001502,
+      "hall_thrust_N": 6.232,
+      "hall_mdot_kg_s": 0.000353,
+      "ion_dv_8t_m_s": 11745.0,
+      "hall_dv_8t_m_s": 7047.0
+    },
+    {
+      "P_kwe": 130.0,
+      "ion_thrust_N": 5.744,
+      "ion_mdot_kg_s": 0.0001953,
+      "hall_thrust_N": 8.101,
+      "hall_mdot_kg_s": 0.0004589,
+      "ion_dv_8t_m_s": 11745.0,
+      "hall_dv_8t_m_s": 7047.0
+    },
+    {
+      "P_kwe": 150.0,
+      "ion_thrust_N": 6.628,
+      "ion_mdot_kg_s": 0.0002253,
+      "hall_thrust_N": 9.347,
+      "hall_mdot_kg_s": 0.0005295,
+      "ion_dv_8t_m_s": 11745.0,
+      "hall_dv_8t_m_s": 7047.0
+    },
+    {
+      "P_kwe": 170.0,
+      "ion_thrust_N": 7.512,
+      "ion_mdot_kg_s": 0.0002553,
+      "hall_thrust_N": 10.594,
+      "hall_mdot_kg_s": 0.0006001,
+      "ion_dv_8t_m_s": 11745.0,
+      "hall_dv_8t_m_s": 7047.0
+    },
+    {
+      "P_kwe": 180.0,
+      "ion_thrust_N": 7.954,
+      "ion_mdot_kg_s": 0.0002704,
+      "hall_thrust_N": 11.217,
+      "hall_mdot_kg_s": 0.0006354,
+      "ion_dv_8t_m_s": 11745.0,
+      "hall_dv_8t_m_s": 7047.0
+    }
+  ],
+  "isp_sensitivity": [
+    {
+      "Isp_s": 1000.0,
+      "ve_m_s": 9806.6,
+      "thrust_N": 20.802,
+      "mdot_kg_s": 0.0021212,
+      "mdot_kg_per_day": 183.27,
+      "burn_days": 43.7,
+      "delta_v_m_s": 3915.0,
+      "impulse_Ns": 78453200.0
+    },
+    {
+      "Isp_s": 1500.0,
+      "ve_m_s": 14710.0,
+      "thrust_N": 13.868,
+      "mdot_kg_s": 0.0009428,
+      "mdot_kg_per_day": 81.46,
+      "burn_days": 98.2,
+      "delta_v_m_s": 5873.0,
+      "impulse_Ns": 117679800.0
+    },
+    {
+      "Isp_s": 1800.0,
+      "ve_m_s": 17652.0,
+      "thrust_N": 11.557,
+      "mdot_kg_s": 0.0006547,
+      "mdot_kg_per_day": 56.57,
+      "burn_days": 141.4,
+      "delta_v_m_s": 7047.0,
+      "impulse_Ns": 141215760.0
+    },
+    {
+      "Isp_s": 2400.0,
+      "ve_m_s": 23536.0,
+      "thrust_N": 8.668,
+      "mdot_kg_s": 0.0003683,
+      "mdot_kg_per_day": 31.82,
+      "burn_days": 251.4,
+      "delta_v_m_s": 9396.0,
+      "impulse_Ns": 188287680.0
+    },
+    {
+      "Isp_s": 3000.0,
+      "ve_m_s": 29419.9,
+      "thrust_N": 6.934,
+      "mdot_kg_s": 0.0002357,
+      "mdot_kg_per_day": 20.36,
+      "burn_days": 392.9,
+      "delta_v_m_s": 11745.0,
+      "impulse_Ns": 235359600.0
+    },
+    {
+      "Isp_s": 3500.0,
+      "ve_m_s": 34323.3,
+      "thrust_N": 5.943,
+      "mdot_kg_s": 0.0001732,
+      "mdot_kg_per_day": 14.96,
+      "burn_days": 534.7,
+      "delta_v_m_s": 13703.0,
+      "impulse_Ns": 274586200.0
+    },
+    {
+      "Isp_s": 4000.0,
+      "ve_m_s": 39226.6,
+      "thrust_N": 5.201,
+      "mdot_kg_s": 0.0001326,
+      "mdot_kg_per_day": 11.45,
+      "burn_days": 698.4,
+      "delta_v_m_s": 15661.0,
+      "impulse_Ns": 313812800.0
+    },
+    {
+      "Isp_s": 5000.0,
+      "ve_m_s": 49033.2,
+      "thrust_N": 4.16,
+      "mdot_kg_s": 8.48e-05,
+      "mdot_kg_per_day": 7.33,
+      "burn_days": 1091.3,
+      "delta_v_m_s": 19576.0,
+      "impulse_Ns": 392266000.0
+    }
+  ],
+  "limitations": [
+    "Efficiency and Isp values are generic assumptions, not a specific thruster data sheet.",
+    "Input power is assumed constant at the full 170 kWe allocation; no part-load or throttling map is included.",
+    "No power-processing-unit efficiency (<100%), plume divergence or lifetime limit is modelled.",
+    "Delta-v uses the rocket equation for impulsive-equivalent burn, not a trajectory."
+  ],
+  "confidence": "Low (inputs) / High (algebra)"
+}

@@ -1,0 +1,4851 @@
+{
+  "title": "Truss structural analysis (idealised bar-element FE)",
+  "model_class": "Linear-elastic 3-D pin-jointed bar FEM solved with NumPy; NOT a certified FEA and not validated against test data. No CalculiX/ANSYS installed.",
+  "mesh": {
+    "node_count": 76,
+    "element_count": 220,
+    "element_types": {
+      "longeron": 72,
+      "frame": 76,
+      "diagonal": 72
+    },
+    "dof": 228,
+    "fixed_dof": 12,
+    "material": {
+      "E_Pa": 70000000000.0,
+      "density_kg_m3": 1600.0,
+      "allowable_stress_MPa": 250.0,
+      "material_class": "ASSUMPTION (CFRP tube effective properties)"
+    },
+    "cross_sections_m2": {
+      "longeron": 0.0012,
+      "frame": 0.0004,
+      "diagonal": 0.0003
+    },
+    "boundary_conditions": "Station 0 (x = -22 m) four nodes fixed in X, Y, Z",
+    "load_cases": [
+      "1.0 g axial (+X) at tip nodes",
+      "0.2 g lateral (+Z) at tip nodes"
+    ],
+    "truss_mass_from_geometry_kg": 558.6,
+    "truss_mass_with_fittings_assumed_kg": 650.0,
+    "solver": "NumPy direct stiffness method, 3-D pin-jointed bar elements (linear elastic)"
+  },
+  "load_cases": {
+    "axial_1g": {
+      "total_load_N": -238338.86026999998,
+      "max_displacement_m": 0.03121,
+      "max_displacement_node": 73,
+      "max_displacement_mm": 31.21,
+      "max_compressive_force_N": -59584.7,
+      "max_compressive_element": 3,
+      "max_compressive_group": "longeron",
+      "max_compressive_stress_MPa": -49.65,
+      "max_tensile_force_N": 0.0,
+      "max_tensile_stress_MPa": 0.0,
+      "reaction_sum_N": [
+        59584.7,
+        0.0,
+        0.0
+      ],
+      "within_allowable": true,
+      "allowable_stress_MPa": 250.0,
+      "elements": [
+        {
+          "i": 0,
+          "j": 4,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 1,
+          "j": 5,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 2,
+          "j": 6,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 3,
+          "j": 7,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 4,
+          "j": 8,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 5,
+          "j": 9,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 7,
+          "j": 11,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 8,
+          "j": 12,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 9,
+          "j": 13,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 10,
+          "j": 14,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 11,
+          "j": 15,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 12,
+          "j": 16,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 13,
+          "j": 17,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 14,
+          "j": 18,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 15,
+          "j": 19,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 16,
+          "j": 20,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 17,
+          "j": 21,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 18,
+          "j": 22,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 19,
+          "j": 23,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 20,
+          "j": 24,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 21,
+          "j": 25,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 22,
+          "j": 26,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 23,
+          "j": 27,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 24,
+          "j": 28,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 25,
+          "j": 29,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 26,
+          "j": 30,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 27,
+          "j": 31,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 28,
+          "j": 32,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 29,
+          "j": 33,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 30,
+          "j": 34,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 31,
+          "j": 35,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 32,
+          "j": 36,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 33,
+          "j": 37,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 34,
+          "j": 38,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 35,
+          "j": 39,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 36,
+          "j": 40,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 37,
+          "j": 41,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 38,
+          "j": 42,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 39,
+          "j": 43,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 40,
+          "j": 44,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 41,
+          "j": 45,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 42,
+          "j": 46,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 43,
+          "j": 47,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 44,
+          "j": 48,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 45,
+          "j": 49,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 46,
+          "j": 50,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 47,
+          "j": 51,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 48,
+          "j": 52,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 49,
+          "j": 53,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 50,
+          "j": 54,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 51,
+          "j": 55,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 52,
+          "j": 56,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 53,
+          "j": 57,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 54,
+          "j": 58,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 55,
+          "j": 59,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 56,
+          "j": 60,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 57,
+          "j": 61,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 58,
+          "j": 62,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 59,
+          "j": 63,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 60,
+          "j": 64,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 61,
+          "j": 65,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 62,
+          "j": 66,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 63,
+          "j": 67,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 64,
+          "j": 68,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 65,
+          "j": 69,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 66,
+          "j": 70,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 67,
+          "j": 71,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 68,
+          "j": 72,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 69,
+          "j": 73,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 70,
+          "j": 74,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 71,
+          "j": 75,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -59.585,
+          "stress_MPa": -49.654
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 3,
+          "j": 0,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 4,
+          "j": 5,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 5,
+          "j": 6,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 6,
+          "j": 7,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 7,
+          "j": 4,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 8,
+          "j": 9,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 10,
+          "j": 11,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 11,
+          "j": 8,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 12,
+          "j": 13,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 13,
+          "j": 14,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 14,
+          "j": 15,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 15,
+          "j": 12,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 16,
+          "j": 17,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 17,
+          "j": 18,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 18,
+          "j": 19,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 19,
+          "j": 16,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 20,
+          "j": 21,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 21,
+          "j": 22,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 22,
+          "j": 23,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 23,
+          "j": 20,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 24,
+          "j": 25,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 25,
+          "j": 26,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 26,
+          "j": 27,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 27,
+          "j": 24,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 28,
+          "j": 29,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 29,
+          "j": 30,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 30,
+          "j": 31,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 31,
+          "j": 28,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 32,
+          "j": 33,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 33,
+          "j": 34,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 34,
+          "j": 35,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 35,
+          "j": 32,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 36,
+          "j": 37,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 37,
+          "j": 38,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 38,
+          "j": 39,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 39,
+          "j": 36,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 40,
+          "j": 41,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 41,
+          "j": 42,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 42,
+          "j": 43,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 43,
+          "j": 40,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 44,
+          "j": 45,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 45,
+          "j": 46,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 46,
+          "j": 47,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 47,
+          "j": 44,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 48,
+          "j": 49,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 49,
+          "j": 50,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 50,
+          "j": 51,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 51,
+          "j": 48,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 52,
+          "j": 53,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 53,
+          "j": 54,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 54,
+          "j": 55,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 55,
+          "j": 52,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 56,
+          "j": 57,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 57,
+          "j": 58,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 58,
+          "j": 59,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 59,
+          "j": 56,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 60,
+          "j": 61,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 61,
+          "j": 62,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 62,
+          "j": 63,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 63,
+          "j": 60,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 64,
+          "j": 65,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 65,
+          "j": 66,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 66,
+          "j": 67,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 67,
+          "j": 64,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 68,
+          "j": 69,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 69,
+          "j": 70,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 70,
+          "j": 71,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 71,
+          "j": 68,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 72,
+          "j": 73,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 73,
+          "j": 74,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 74,
+          "j": 75,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 75,
+          "j": 72,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 1,
+          "j": 6,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 2,
+          "j": 7,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 3,
+          "j": 4,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 5,
+          "j": 8,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 6,
+          "j": 9,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 4,
+          "j": 11,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 8,
+          "j": 13,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 9,
+          "j": 14,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 10,
+          "j": 15,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 11,
+          "j": 12,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 13,
+          "j": 16,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 14,
+          "j": 17,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 15,
+          "j": 18,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 12,
+          "j": 19,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 16,
+          "j": 21,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 17,
+          "j": 22,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 18,
+          "j": 23,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 19,
+          "j": 20,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 21,
+          "j": 24,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 22,
+          "j": 25,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 23,
+          "j": 26,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 20,
+          "j": 27,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 24,
+          "j": 29,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 25,
+          "j": 30,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 26,
+          "j": 31,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 27,
+          "j": 28,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 29,
+          "j": 32,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 30,
+          "j": 33,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 31,
+          "j": 34,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 28,
+          "j": 35,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 32,
+          "j": 37,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 33,
+          "j": 38,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 34,
+          "j": 39,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 35,
+          "j": 36,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 37,
+          "j": 40,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 38,
+          "j": 41,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 39,
+          "j": 42,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 36,
+          "j": 43,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 40,
+          "j": 45,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 41,
+          "j": 46,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 42,
+          "j": 47,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 43,
+          "j": 44,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 45,
+          "j": 48,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 46,
+          "j": 49,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 47,
+          "j": 50,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 44,
+          "j": 51,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 48,
+          "j": 53,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 49,
+          "j": 54,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 50,
+          "j": 55,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 51,
+          "j": 52,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 53,
+          "j": 56,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 54,
+          "j": 57,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 55,
+          "j": 58,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 52,
+          "j": 59,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 56,
+          "j": 61,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 57,
+          "j": 62,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 58,
+          "j": 63,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 59,
+          "j": 60,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 61,
+          "j": 64,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 62,
+          "j": 65,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 63,
+          "j": 66,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 60,
+          "j": 67,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 64,
+          "j": 69,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 65,
+          "j": 70,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 66,
+          "j": 71,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 67,
+          "j": 68,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 69,
+          "j": 72,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 70,
+          "j": 73,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 71,
+          "j": 74,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 68,
+          "j": 75,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        }
+      ],
+      "node_displacements_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.734,
+          -1.927,
+          1.927
+        ],
+        [
+          -1.734,
+          -1.927,
+          -1.927
+        ],
+        [
+          -1.734,
+          1.927,
+          -1.927
+        ],
+        [
+          -1.734,
+          1.927,
+          1.927
+        ],
+        [
+          -3.468,
+          -0.0,
+          -0.0
+        ],
+        [
+          -3.468,
+          -0.0,
+          -0.0
+        ],
+        [
+          -3.468,
+          0.0,
+          -0.0
+        ],
+        [
+          -3.468,
+          0.0,
+          -0.0
+        ],
+        [
+          -5.202,
+          -1.927,
+          1.927
+        ],
+        [
+          -5.202,
+          -1.927,
+          -1.927
+        ],
+        [
+          -5.202,
+          1.927,
+          -1.927
+        ],
+        [
+          -5.202,
+          1.927,
+          1.927
+        ],
+        [
+          -6.936,
+          -0.0,
+          -0.0
+        ],
+        [
+          -6.936,
+          -0.0,
+          -0.0
+        ],
+        [
+          -6.936,
+          0.0,
+          -0.0
+        ],
+        [
+          -6.936,
+          0.0,
+          -0.0
+        ],
+        [
+          -8.67,
+          -1.927,
+          1.927
+        ],
+        [
+          -8.67,
+          -1.927,
+          -1.927
+        ],
+        [
+          -8.67,
+          1.927,
+          -1.927
+        ],
+        [
+          -8.67,
+          1.927,
+          1.927
+        ],
+        [
+          -10.404,
+          -0.0,
+          -0.0
+        ],
+        [
+          -10.404,
+          -0.0,
+          -0.0
+        ],
+        [
+          -10.404,
+          0.0,
+          -0.0
+        ],
+        [
+          -10.404,
+          0.0,
+          -0.0
+        ],
+        [
+          -12.138,
+          -1.927,
+          1.927
+        ],
+        [
+          -12.138,
+          -1.927,
+          -1.927
+        ],
+        [
+          -12.138,
+          1.927,
+          -1.927
+        ],
+        [
+          -12.138,
+          1.927,
+          1.927
+        ],
+        [
+          -13.872,
+          -0.0,
+          -0.0
+        ],
+        [
+          -13.872,
+          -0.0,
+          -0.0
+        ],
+        [
+          -13.872,
+          0.0,
+          -0.0
+        ],
+        [
+          -13.872,
+          0.0,
+          -0.0
+        ],
+        [
+          -15.606,
+          -1.927,
+          1.927
+        ],
+        [
+          -15.606,
+          -1.927,
+          -1.927
+        ],
+        [
+          -15.606,
+          1.927,
+          -1.927
+        ],
+        [
+          -15.606,
+          1.927,
+          1.927
+        ],
+        [
+          -17.339,
+          -0.0,
+          -0.0
+        ],
+        [
+          -17.339,
+          -0.0,
+          0.0
+        ],
+        [
+          -17.339,
+          0.0,
+          0.0
+        ],
+        [
+          -17.339,
+          0.0,
+          -0.0
+        ],
+        [
+          -19.073,
+          -1.927,
+          1.927
+        ],
+        [
+          -19.073,
+          -1.927,
+          -1.927
+        ],
+        [
+          -19.073,
+          1.927,
+          -1.927
+        ],
+        [
+          -19.073,
+          1.927,
+          1.927
+        ],
+        [
+          -20.807,
+          -0.0,
+          -0.0
+        ],
+        [
+          -20.807,
+          -0.0,
+          0.0
+        ],
+        [
+          -20.807,
+          0.0,
+          0.0
+        ],
+        [
+          -20.807,
+          0.0,
+          -0.0
+        ],
+        [
+          -22.541,
+          -1.927,
+          1.927
+        ],
+        [
+          -22.541,
+          -1.927,
+          -1.927
+        ],
+        [
+          -22.541,
+          1.927,
+          -1.927
+        ],
+        [
+          -22.541,
+          1.927,
+          1.927
+        ],
+        [
+          -24.275,
+          -0.0,
+          -0.0
+        ],
+        [
+          -24.275,
+          -0.0,
+          0.0
+        ],
+        [
+          -24.275,
+          0.0,
+          0.0
+        ],
+        [
+          -24.275,
+          0.0,
+          -0.0
+        ],
+        [
+          -26.009,
+          -1.927,
+          1.927
+        ],
+        [
+          -26.009,
+          -1.927,
+          -1.927
+        ],
+        [
+          -26.009,
+          1.927,
+          -1.927
+        ],
+        [
+          -26.009,
+          1.927,
+          1.927
+        ],
+        [
+          -27.743,
+          -0.0,
+          -0.0
+        ],
+        [
+          -27.743,
+          -0.0,
+          0.0
+        ],
+        [
+          -27.743,
+          0.0,
+          0.0
+        ],
+        [
+          -27.743,
+          0.0,
+          -0.0
+        ],
+        [
+          -29.477,
+          -1.927,
+          1.927
+        ],
+        [
+          -29.477,
+          -1.927,
+          -1.927
+        ],
+        [
+          -29.477,
+          1.927,
+          -1.927
+        ],
+        [
+          -29.477,
+          1.927,
+          1.927
+        ],
+        [
+          -31.211,
+          -0.0,
+          -0.0
+        ],
+        [
+          -31.211,
+          -0.0,
+          0.0
+        ],
+        [
+          -31.211,
+          0.0,
+          0.0
+        ],
+        [
+          -31.211,
+          0.0,
+          -0.0
+        ]
+      ]
+    },
+    "lateral_0.2g": {
+      "total_load_N": 47667.772054,
+      "max_displacement_m": 3.48761,
+      "max_displacement_node": 74,
+      "max_displacement_mm": 3487.61,
+      "max_compressive_force_N": -476677.7,
+      "max_compressive_element": 0,
+      "max_compressive_group": "longeron",
+      "max_compressive_stress_MPa": -397.23,
+      "max_tensile_force_N": 476677.7,
+      "max_tensile_stress_MPa": 397.23,
+      "reaction_sum_N": [
+        476677.7,
+        -0.0,
+        0.0
+      ],
+      "within_allowable": false,
+      "allowable_stress_MPa": 250.0,
+      "elements": [
+        {
+          "i": 0,
+          "j": 4,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -476.678,
+          "stress_MPa": -397.231
+        },
+        {
+          "i": 1,
+          "j": 5,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -450.196,
+          "stress_MPa": -375.163
+        },
+        {
+          "i": 2,
+          "j": 6,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 476.678,
+          "stress_MPa": 397.231
+        },
+        {
+          "i": 3,
+          "j": 7,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 450.196,
+          "stress_MPa": 375.163
+        },
+        {
+          "i": 4,
+          "j": 8,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -423.714,
+          "stress_MPa": -353.095
+        },
+        {
+          "i": 5,
+          "j": 9,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -450.196,
+          "stress_MPa": -375.163
+        },
+        {
+          "i": 6,
+          "j": 10,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 423.714,
+          "stress_MPa": 353.095
+        },
+        {
+          "i": 7,
+          "j": 11,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 450.196,
+          "stress_MPa": 375.163
+        },
+        {
+          "i": 8,
+          "j": 12,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -423.714,
+          "stress_MPa": -353.095
+        },
+        {
+          "i": 9,
+          "j": 13,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -397.231,
+          "stress_MPa": -331.026
+        },
+        {
+          "i": 10,
+          "j": 14,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 423.714,
+          "stress_MPa": 353.095
+        },
+        {
+          "i": 11,
+          "j": 15,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 397.231,
+          "stress_MPa": 331.026
+        },
+        {
+          "i": 12,
+          "j": 16,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -370.749,
+          "stress_MPa": -308.958
+        },
+        {
+          "i": 13,
+          "j": 17,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -397.231,
+          "stress_MPa": -331.026
+        },
+        {
+          "i": 14,
+          "j": 18,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 370.749,
+          "stress_MPa": 308.958
+        },
+        {
+          "i": 15,
+          "j": 19,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 397.231,
+          "stress_MPa": 331.026
+        },
+        {
+          "i": 16,
+          "j": 20,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -370.749,
+          "stress_MPa": -308.958
+        },
+        {
+          "i": 17,
+          "j": 21,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -344.267,
+          "stress_MPa": -286.889
+        },
+        {
+          "i": 18,
+          "j": 22,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 370.749,
+          "stress_MPa": 308.958
+        },
+        {
+          "i": 19,
+          "j": 23,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 344.267,
+          "stress_MPa": 286.889
+        },
+        {
+          "i": 20,
+          "j": 24,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -317.785,
+          "stress_MPa": -264.821
+        },
+        {
+          "i": 21,
+          "j": 25,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -344.267,
+          "stress_MPa": -286.889
+        },
+        {
+          "i": 22,
+          "j": 26,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 317.785,
+          "stress_MPa": 264.821
+        },
+        {
+          "i": 23,
+          "j": 27,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 344.267,
+          "stress_MPa": 286.889
+        },
+        {
+          "i": 24,
+          "j": 28,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -317.785,
+          "stress_MPa": -264.821
+        },
+        {
+          "i": 25,
+          "j": 29,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -291.303,
+          "stress_MPa": -242.753
+        },
+        {
+          "i": 26,
+          "j": 30,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 317.785,
+          "stress_MPa": 264.821
+        },
+        {
+          "i": 27,
+          "j": 31,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 291.303,
+          "stress_MPa": 242.753
+        },
+        {
+          "i": 28,
+          "j": 32,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -264.821,
+          "stress_MPa": -220.684
+        },
+        {
+          "i": 29,
+          "j": 33,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -291.303,
+          "stress_MPa": -242.753
+        },
+        {
+          "i": 30,
+          "j": 34,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 264.821,
+          "stress_MPa": 220.684
+        },
+        {
+          "i": 31,
+          "j": 35,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 291.303,
+          "stress_MPa": 242.753
+        },
+        {
+          "i": 32,
+          "j": 36,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -264.821,
+          "stress_MPa": -220.684
+        },
+        {
+          "i": 33,
+          "j": 37,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -238.339,
+          "stress_MPa": -198.616
+        },
+        {
+          "i": 34,
+          "j": 38,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 264.821,
+          "stress_MPa": 220.684
+        },
+        {
+          "i": 35,
+          "j": 39,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 238.339,
+          "stress_MPa": 198.616
+        },
+        {
+          "i": 36,
+          "j": 40,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -211.857,
+          "stress_MPa": -176.547
+        },
+        {
+          "i": 37,
+          "j": 41,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -238.339,
+          "stress_MPa": -198.616
+        },
+        {
+          "i": 38,
+          "j": 42,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 211.857,
+          "stress_MPa": 176.547
+        },
+        {
+          "i": 39,
+          "j": 43,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 238.339,
+          "stress_MPa": 198.616
+        },
+        {
+          "i": 40,
+          "j": 44,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -211.857,
+          "stress_MPa": -176.547
+        },
+        {
+          "i": 41,
+          "j": 45,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -185.375,
+          "stress_MPa": -154.479
+        },
+        {
+          "i": 42,
+          "j": 46,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 211.857,
+          "stress_MPa": 176.547
+        },
+        {
+          "i": 43,
+          "j": 47,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 185.375,
+          "stress_MPa": 154.479
+        },
+        {
+          "i": 44,
+          "j": 48,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -158.893,
+          "stress_MPa": -132.41
+        },
+        {
+          "i": 45,
+          "j": 49,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -185.375,
+          "stress_MPa": -154.479
+        },
+        {
+          "i": 46,
+          "j": 50,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 158.893,
+          "stress_MPa": 132.41
+        },
+        {
+          "i": 47,
+          "j": 51,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 185.375,
+          "stress_MPa": 154.479
+        },
+        {
+          "i": 48,
+          "j": 52,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -158.893,
+          "stress_MPa": -132.41
+        },
+        {
+          "i": 49,
+          "j": 53,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -132.41,
+          "stress_MPa": -110.342
+        },
+        {
+          "i": 50,
+          "j": 54,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 158.893,
+          "stress_MPa": 132.41
+        },
+        {
+          "i": 51,
+          "j": 55,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 132.41,
+          "stress_MPa": 110.342
+        },
+        {
+          "i": 52,
+          "j": 56,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -105.928,
+          "stress_MPa": -88.274
+        },
+        {
+          "i": 53,
+          "j": 57,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -132.41,
+          "stress_MPa": -110.342
+        },
+        {
+          "i": 54,
+          "j": 58,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 105.928,
+          "stress_MPa": 88.274
+        },
+        {
+          "i": 55,
+          "j": 59,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 132.41,
+          "stress_MPa": 110.342
+        },
+        {
+          "i": 56,
+          "j": 60,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -105.928,
+          "stress_MPa": -88.274
+        },
+        {
+          "i": 57,
+          "j": 61,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -79.446,
+          "stress_MPa": -66.205
+        },
+        {
+          "i": 58,
+          "j": 62,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 105.928,
+          "stress_MPa": 88.274
+        },
+        {
+          "i": 59,
+          "j": 63,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 79.446,
+          "stress_MPa": 66.205
+        },
+        {
+          "i": 60,
+          "j": 64,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -52.964,
+          "stress_MPa": -44.137
+        },
+        {
+          "i": 61,
+          "j": 65,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -79.446,
+          "stress_MPa": -66.205
+        },
+        {
+          "i": 62,
+          "j": 66,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 52.964,
+          "stress_MPa": 44.137
+        },
+        {
+          "i": 63,
+          "j": 67,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 79.446,
+          "stress_MPa": 66.205
+        },
+        {
+          "i": 64,
+          "j": 68,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -52.964,
+          "stress_MPa": -44.137
+        },
+        {
+          "i": 65,
+          "j": 69,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -26.482,
+          "stress_MPa": -22.068
+        },
+        {
+          "i": 66,
+          "j": 70,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 52.964,
+          "stress_MPa": 44.137
+        },
+        {
+          "i": 67,
+          "j": 71,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 26.482,
+          "stress_MPa": 22.068
+        },
+        {
+          "i": 68,
+          "j": 72,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 69,
+          "j": 73,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": -26.482,
+          "stress_MPa": -22.068
+        },
+        {
+          "i": 70,
+          "j": 74,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 71,
+          "j": 75,
+          "group": "longeron",
+          "area_m2": 0.0012,
+          "length_m": 2.444,
+          "axial_force_kN": 26.482,
+          "stress_MPa": 22.068
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 3,
+          "j": 0,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 4,
+          "j": 5,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 5,
+          "j": 6,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 6,
+          "j": 7,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 7,
+          "j": 4,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 8,
+          "j": 9,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 9,
+          "j": 10,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 10,
+          "j": 11,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 11,
+          "j": 8,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 12,
+          "j": 13,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 13,
+          "j": 14,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 14,
+          "j": 15,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 15,
+          "j": 12,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 16,
+          "j": 17,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 17,
+          "j": 18,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 18,
+          "j": 19,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 19,
+          "j": 16,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 20,
+          "j": 21,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 21,
+          "j": 22,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 22,
+          "j": 23,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 23,
+          "j": 20,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 24,
+          "j": 25,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 25,
+          "j": 26,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 26,
+          "j": 27,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 27,
+          "j": 24,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 28,
+          "j": 29,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 29,
+          "j": 30,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 30,
+          "j": 31,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 31,
+          "j": 28,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 32,
+          "j": 33,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 33,
+          "j": 34,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 34,
+          "j": 35,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 35,
+          "j": 32,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 36,
+          "j": 37,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 37,
+          "j": 38,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 38,
+          "j": 39,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 39,
+          "j": 36,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 40,
+          "j": 41,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 41,
+          "j": 42,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 42,
+          "j": 43,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 43,
+          "j": 40,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 44,
+          "j": 45,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 45,
+          "j": 46,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 46,
+          "j": 47,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 47,
+          "j": 44,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 48,
+          "j": 49,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 49,
+          "j": 50,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 50,
+          "j": 51,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 51,
+          "j": 48,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 52,
+          "j": 53,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 53,
+          "j": 54,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 54,
+          "j": 55,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 55,
+          "j": 52,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 56,
+          "j": 57,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 57,
+          "j": 58,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 58,
+          "j": 59,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 59,
+          "j": 56,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 60,
+          "j": 61,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 61,
+          "j": 62,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 62,
+          "j": 63,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 63,
+          "j": 60,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 64,
+          "j": 65,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 65,
+          "j": 66,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 66,
+          "j": 67,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 67,
+          "j": 64,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 68,
+          "j": 69,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 69,
+          "j": 70,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 70,
+          "j": 71,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 71,
+          "j": 68,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 72,
+          "j": 73,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 73,
+          "j": 74,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": -11.917,
+          "stress_MPa": -29.792
+        },
+        {
+          "i": 74,
+          "j": 75,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 75,
+          "j": 72,
+          "group": "frame",
+          "area_m2": 0.0004,
+          "length_m": 2.2,
+          "axial_force_kN": 11.917,
+          "stress_MPa": 29.792
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 1,
+          "j": 6,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 2,
+          "j": 7,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 3,
+          "j": 4,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 5,
+          "j": 8,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 6,
+          "j": 9,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 4,
+          "j": 11,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 8,
+          "j": 13,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 9,
+          "j": 14,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 10,
+          "j": 15,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 11,
+          "j": 12,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 13,
+          "j": 16,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 14,
+          "j": 17,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 15,
+          "j": 18,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 12,
+          "j": 19,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 16,
+          "j": 21,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 17,
+          "j": 22,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 18,
+          "j": 23,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 19,
+          "j": 20,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 21,
+          "j": 24,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 22,
+          "j": 25,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 23,
+          "j": 26,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 20,
+          "j": 27,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 24,
+          "j": 29,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 25,
+          "j": 30,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 26,
+          "j": 31,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 27,
+          "j": 28,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 29,
+          "j": 32,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 30,
+          "j": 33,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 31,
+          "j": 34,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 28,
+          "j": 35,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 32,
+          "j": 37,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 33,
+          "j": 38,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 34,
+          "j": 39,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 35,
+          "j": 36,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 37,
+          "j": 40,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 38,
+          "j": 41,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 39,
+          "j": 42,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 36,
+          "j": 43,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 40,
+          "j": 45,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 41,
+          "j": 46,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 42,
+          "j": 47,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 43,
+          "j": 44,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 45,
+          "j": 48,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 46,
+          "j": 49,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 47,
+          "j": 50,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 44,
+          "j": 51,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 48,
+          "j": 53,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 49,
+          "j": 54,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 50,
+          "j": 55,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 51,
+          "j": 52,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 53,
+          "j": 56,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 54,
+          "j": 57,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 55,
+          "j": 58,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 52,
+          "j": 59,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 56,
+          "j": 61,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 57,
+          "j": 62,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 58,
+          "j": 63,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 59,
+          "j": 60,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 61,
+          "j": 64,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 62,
+          "j": 65,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 63,
+          "j": 66,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 60,
+          "j": 67,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 64,
+          "j": 69,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 65,
+          "j": 70,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        },
+        {
+          "i": 66,
+          "j": 71,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 0.0,
+          "stress_MPa": 0.0
+        },
+        {
+          "i": 67,
+          "j": 68,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 69,
+          "j": 72,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 70,
+          "j": 73,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": 35.628,
+          "stress_MPa": 118.76
+        },
+        {
+          "i": 71,
+          "j": 74,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -0.0,
+          "stress_MPa": -0.0
+        },
+        {
+          "i": 68,
+          "j": 75,
+          "group": "diagonal",
+          "area_m2": 0.0003,
+          "length_m": 3.289,
+          "axial_force_kN": -35.628,
+          "stress_MPa": -118.76
+        }
+      ],
+      "node_displacements_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -13.872,
+          -14.557,
+          23.753
+        ],
+        [
+          -13.101,
+          -14.557,
+          23.753
+        ],
+        [
+          13.872,
+          -14.557,
+          23.753
+        ],
+        [
+          13.101,
+          -14.557,
+          23.753
+        ],
+        [
+          -26.202,
+          -0.0,
+          76.62
+        ],
+        [
+          -26.202,
+          -0.0,
+          76.62
+        ],
+        [
+          26.202,
+          0.0,
+          76.62
+        ],
+        [
+          26.202,
+          0.0,
+          76.62
+        ],
+        [
+          -38.532,
+          -12.844,
+          156.887
+        ],
+        [
+          -37.762,
+          -12.844,
+          156.887
+        ],
+        [
+          38.532,
+          -12.844,
+          156.887
+        ],
+        [
+          37.762,
+          -12.844,
+          156.887
+        ],
+        [
+          -49.321,
+          -0.0,
+          262.842
+        ],
+        [
+          -49.321,
+          -0.0,
+          262.842
+        ],
+        [
+          49.321,
+          0.0,
+          262.842
+        ],
+        [
+          49.321,
+          0.0,
+          262.842
+        ],
+        [
+          -60.11,
+          -11.132,
+          392.773
+        ],
+        [
+          -59.34,
+          -11.132,
+          392.773
+        ],
+        [
+          60.11,
+          -11.132,
+          392.773
+        ],
+        [
+          59.34,
+          -11.132,
+          392.773
+        ],
+        [
+          -69.358,
+          -0.0,
+          544.967
+        ],
+        [
+          -69.358,
+          -0.0,
+          544.967
+        ],
+        [
+          69.358,
+          0.0,
+          544.967
+        ],
+        [
+          69.358,
+          0.0,
+          544.967
+        ],
+        [
+          -78.606,
+          -9.419,
+          717.711
+        ],
+        [
+          -77.835,
+          -9.419,
+          717.711
+        ],
+        [
+          78.606,
+          -9.419,
+          717.711
+        ],
+        [
+          77.835,
+          -9.419,
+          717.711
+        ],
+        [
+          -86.312,
+          -0.0,
+          909.293
+        ],
+        [
+          -86.312,
+          -0.0,
+          909.293
+        ],
+        [
+          86.312,
+          0.0,
+          909.293
+        ],
+        [
+          86.312,
+          0.0,
+          909.293
+        ],
+        [
+          -94.018,
+          -7.706,
+          1118.001
+        ],
+        [
+          -93.248,
+          -7.706,
+          1118.001
+        ],
+        [
+          94.018,
+          -7.706,
+          1118.001
+        ],
+        [
+          93.248,
+          -7.706,
+          1118.001
+        ],
+        [
+          -100.184,
+          -0.0,
+          1342.121
+        ],
+        [
+          -100.184,
+          -0.0,
+          1342.121
+        ],
+        [
+          100.184,
+          0.0,
+          1342.121
+        ],
+        [
+          100.184,
+          0.0,
+          1342.121
+        ],
+        [
+          -106.349,
+          -5.994,
+          1579.942
+        ],
+        [
+          -105.578,
+          -5.994,
+          1579.942
+        ],
+        [
+          106.349,
+          -5.994,
+          1579.942
+        ],
+        [
+          105.578,
+          -5.994,
+          1579.942
+        ],
+        [
+          -110.973,
+          -0.0,
+          1829.751
+        ],
+        [
+          -110.973,
+          -0.0,
+          1829.751
+        ],
+        [
+          110.973,
+          0.0,
+          1829.751
+        ],
+        [
+          110.973,
+          0.0,
+          1829.751
+        ],
+        [
+          -115.596,
+          -4.281,
+          2089.834
+        ],
+        [
+          -114.826,
+          -4.281,
+          2089.834
+        ],
+        [
+          115.596,
+          -4.281,
+          2089.834
+        ],
+        [
+          114.826,
+          -4.281,
+          2089.834
+        ],
+        [
+          -118.679,
+          -0.0,
+          2358.481
+        ],
+        [
+          -118.679,
+          -0.0,
+          2358.481
+        ],
+        [
+          118.679,
+          0.0,
+          2358.481
+        ],
+        [
+          118.679,
+          0.0,
+          2358.481
+        ],
+        [
+          -121.762,
+          -2.569,
+          2633.978
+        ],
+        [
+          -120.991,
+          -2.569,
+          2633.978
+        ],
+        [
+          121.762,
+          -2.569,
+          2633.978
+        ],
+        [
+          120.991,
+          -2.569,
+          2633.978
+        ],
+        [
+          -123.303,
+          -0.0,
+          2914.612
+        ],
+        [
+          -123.303,
+          -0.0,
+          2914.612
+        ],
+        [
+          123.303,
+          0.0,
+          2914.612
+        ],
+        [
+          123.303,
+          0.0,
+          2914.612
+        ],
+        [
+          -124.844,
+          -0.856,
+          3198.671
+        ],
+        [
+          -124.074,
+          -0.856,
+          3198.671
+        ],
+        [
+          124.844,
+          -0.856,
+          3198.671
+        ],
+        [
+          124.074,
+          -0.856,
+          3198.671
+        ],
+        [
+          -124.844,
+          -0.0,
+          3485.379
+        ],
+        [
+          -124.844,
+          -0.0,
+          3484.443
+        ],
+        [
+          124.844,
+          0.0,
+          3485.379
+        ],
+        [
+          124.844,
+          0.0,
+          3484.443
+        ]
+      ]
+    }
+  },
+  "design_assessment": {
+    "axial_1g": {
+      "status": "PASS",
+      "max_stress_MPa": 49.65,
+      "allowable_MPa": 250.0,
+      "deflection_mm": 31.21,
+      "buckling_margin": 3.55
+    },
+    "lateral_0p2g": {
+      "status": "FAIL",
+      "max_stress_MPa": 397.23,
+      "allowable_MPa": 250.0,
+      "deflection_mm": 3487.61,
+      "note": "The lightweight pin-jointed truss is flexible in bending. A 0.2 g lateral cantilever load exceeds the conceptual 250 MPa allowable and gives ~3.5 m tip deflection. Limit lateral manoeuvre load to <= 0.1 g, or add bending stiffness / launch restraints."
+    }
+  },
+  "buckling_check": {
+    "element": "Longeron bay (100 x 100 x 3 mm CFRP tube)",
+    "length_m": 2.4444444444444446,
+    "E_GPa": 70.0,
+    "I_m4": 1.829e-06,
+    "K_eff": 1.0,
+    "euler_critical_load_kN": 211.5,
+    "max_longeron_compression_kN": 59.58,
+    "buckling_margin": 3.55,
+    "note": "Pin-ended Euler column estimate; joint fixity, imperfections and interaction with lateral loads are not included."
+  },
+  "thermal_expansion": {
+    "dT_k": 100.0,
+    "length_m": 44.0,
+    "cfrp_axial_expansion_mm": 2.2,
+    "aluminium_expansion_mm": 96.8,
+    "alpha_cfrp_per_k": 5e-07,
+    "alpha_al_per_k": 2.2e-05,
+    "note": "Unrestrained free expansion over uniform 100 K rise. CFRP alpha is a generic unidirectional value; joints and gradients are not modelled."
+  },
+  "deployment_load": {
+    "assumption": "Radiator wing 10 m span deployed slowly (quasi-static), 0.05 g lateral design in addition to 0.2 g manoeuvre load at wing root hinges.",
+    "root_moment_Nm": 33309.5,
+    "note": "First-order estimate only; hinge hardware is not sized. Documented as limitation."
+  },
+  "limitations": [
+    "Pin-jointed bar idealisation: no beam bending stiffness, no joint eccentricity, no bolt/weld detail stress.",
+    "Material properties and allowables are assumptions; no knock-down factors or test data.",
+    "No modal, dynamic, fatigue or buckling eigenvalue analysis was performed.",
+    "Load cases are conceptual (1 g handling and 0.2 g manoeuvre); actual in-space loads depend on thrust and spin/pointing profiles.",
+    "CalculiX/Abaqus are not installed; the in-house bar solver is the documented lower-fidelity alternative."
+  ],
+  "confidence": "Medium for the numerical method / Low for inputs"
+}

@@ -1,0 +1,208 @@
+{
+  "project": "HYBRID NUCLEAR-SOLAR DEEP SPACE VEHICLE",
+  "units": "metres",
+  "axis_convention": "+X reactor/propulsion end, -X payload/avionics end, Y lateral, Z vertical",
+  "components": [
+    {
+      "id": "R-01",
+      "name": "Nuclear Reactor Module",
+      "collection": "02_REACTOR_ASSEMBLY",
+      "parent": "TR-01",
+      "position_m": [26.2, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"length": 5.4, "diameter": 2.6},
+      "material": "Industrial metallic ceramic / high-temperature alloy",
+      "interfaces": ["SH-01 shielding interface", "PC-01 power conversion loop", "TR-01 rear truss node ring", "radiator heat-rejection loop (conceptual)"]
+    },
+    {
+      "id": "SH-01",
+      "name": "Radiation Shielding Assembly",
+      "collection": "02_REACTOR_ASSEMBLY",
+      "parent": "TR-01",
+      "position_m": [23.3, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"length": 0.55, "diameter": 5.2},
+      "material": "Dense metallic shielding representation",
+      "interfaces": ["R-01 reactor interface", "TR-01 forward node ring", "shadow-cone geometry boundary (conceptual)"]
+    },
+    {
+      "id": "PC-01",
+      "name": "Power Conversion System",
+      "collection": "02_REACTOR_ASSEMBLY",
+      "parent": "R-01",
+      "position_m": [22.0, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"ring_radius": 1.75, "unit_count": 4, "unit_size": [0.95, 0.8, 0.8]},
+      "material": "Titanium / high-temperature alloy",
+      "interfaces": ["R-01 thermal loop (conceptual)", "PM-01 electrical bus", "RD-01 radiator loop (conceptual)"]
+    },
+    {
+      "id": "PCS-01",
+      "name": "Power Conditioning Electronics",
+      "collection": "09_POWER_SYSTEM",
+      "parent": "TR-01",
+      "position_m": [20.4, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"ring_radius": 1.5, "box_count": 4, "box_size": [0.9, 0.6, 0.6]},
+      "material": "Aluminum alloy enclosure",
+      "interfaces": ["PC-01 output", "PM-01 high-voltage bus", "EP-01 PPU feed"]
+    },
+    {
+      "id": "TR-01",
+      "name": "Main Structural Truss",
+      "collection": "01_MAIN_STRUCTURE",
+      "parent": null,
+      "position_m": [0.0, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"length": 44.0, "cross_section": 2.2, "beam_size": 0.12, "bay_spacing": 2.5},
+      "material": "Carbon-fiber composite / aluminum-lithium alloy",
+      "interfaces": ["R-01 forward node ring", "PB-01 payload interface ring", "RD-01 radiator booms", "SA-01 solar booms", "ES-01 / PM-01 mounting rails"]
+    },
+    {
+      "id": "RD-01",
+      "name": "Thermal Radiator Assembly",
+      "collection": "03_RADIATOR_SYSTEM",
+      "parent": "TR-01",
+      "position_m": [15.0, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"wing_count": 2, "wing_length_x": 13.0, "wing_span_y": 10.0, "thickness": 0.12},
+      "material": "Dark high-emissivity coating on composite panel",
+      "interfaces": ["PC-01 heat-rejection loop (conceptual)", "TR-01 side mounting rails", "deployment booms and hinges"]
+    },
+    {
+      "id": "SA-01",
+      "name": "Solar Array Assembly",
+      "collection": "04_SOLAR_ARRAYS",
+      "parent": "TR-01",
+      "position_m": [-10.5, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"wing_count_total": 4, "wing_length_x": 8.0, "wing_span_y": 3.0, "thickness": 0.06},
+      "material": "Deep blue-black photovoltaic cells / aluminum frame",
+      "interfaces": ["TR-01 side mounting rails", "PCS-01 solar power input", "deployment hinges and booms"]
+    },
+    {
+      "id": "PB-01",
+      "name": "Payload Bus",
+      "collection": "05_PAYLOAD_MODULE",
+      "parent": "TR-01",
+      "position_m": [-25.2, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"length": 6.4, "diameter": 3.0},
+      "material": "White aerospace finish / gold multilayer insulation",
+      "interfaces": ["TR-01 aft interface ring", "AN-01 high-gain dish", "AV-01 avionics", "instrument platform"]
+    },
+    {
+      "id": "AV-01",
+      "name": "Avionics Module",
+      "collection": "06_AVIONICS",
+      "parent": "PB-01",
+      "position_m": [-23.4, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"module_count": 4, "module_size": [0.9, 1.0, 0.8]},
+      "material": "Aluminum alloy / metallic enclosure",
+      "interfaces": ["PB-01 data bus", "PM-01 power feed", "star trackers", "camera and LIDAR sensors"]
+    },
+    {
+      "id": "AN-01",
+      "name": "High-Gain Dish Antenna",
+      "collection": "12_ANTENNAS_AND_SENSORS",
+      "parent": "PB-01",
+      "position_m": [-28.9, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"diameter": 4.0, "depth": 0.7},
+      "material": "Metallic reflective surface",
+      "interfaces": ["PB-01 forward face", "RF feed horn"]
+    },
+    {
+      "id": "EP-01",
+      "name": "Electric Propulsion Assembly",
+      "collection": "07_ELECTRIC_PROPULSION",
+      "parent": "TR-01",
+      "position_m": [28.6, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"thrust_frame_x": 28.6, "ring_radius": 2.55, "ion_count": 6, "hall_count": 4, "ion_radius": 0.34, "ion_length": 0.8, "hall_radius": 0.26, "hall_length": 0.55},
+      "material": "Titanium / high-temperature alloy / ceramic discharge chamber",
+      "interfaces": ["TR-01 forward node ring", "PCS-01 / PM-01 electrical feed", "propellant tanks and feed lines"]
+    },
+    {
+      "id": "PT-01",
+      "name": "Electric Propellant Tank Set",
+      "collection": "09_POWER_SYSTEM",
+      "parent": "TR-01",
+      "position_m": [19.9, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"tank_count": 4, "tank_radius": 0.75},
+      "material": "Titanium propellant tank representation",
+      "interfaces": ["EP-01 feed lines", "TR-01 tank mounting frame"]
+    },
+    {
+      "id": "NTP-01",
+      "name": "Optional Nuclear Thermal Propulsion",
+      "collection": "08_NUCLEAR_THERMAL_PROPULSION",
+      "parent": null,
+      "position_m": [32.5, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"engine_radius": 0.8, "engine_length": 2.4, "nozzle_exit_radius": 1.6, "nozzle_length": 1.8, "tank_radius": 1.2},
+      "material": "Titanium / high-temperature alloy / metallic nozzle",
+      "interfaces": ["separate optional propulsion interface (conceptual)", "H2 propellant tank", "feed-system connections"],
+      "enabled_default": false,
+      "note": "displayed as a separate optional propulsion architecture; not interchangeable with the electric thruster system"
+    },
+    {
+      "id": "ES-01",
+      "name": "Energy Storage System",
+      "collection": "09_POWER_SYSTEM",
+      "parent": "TR-01",
+      "position_m": [0.3, 0.0, -1.45],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"module_count": 4, "module_size": [1.0, 0.9, 0.7]},
+      "material": "Aluminum enclosure / lithium-ion cell representation",
+      "interfaces": ["PM-01 DC bus", "PCS-01 charge path (conceptual)", "TR-01 lower mounting rail"]
+    },
+    {
+      "id": "PM-01",
+      "name": "Power Management and Distribution",
+      "collection": "09_POWER_SYSTEM",
+      "parent": "TR-01",
+      "position_m": [-2.8, 0.0, 1.45],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"box_count": 3, "box_size": [1.1, 0.9, 0.7]},
+      "material": "Aluminum alloy enclosure / high-voltage electronics",
+      "interfaces": ["PCS-01 input", "ES-01 battery bus", "EP-01 power-processing units", "SA-01 solar input"],
+      "bus_voltage_vdc": [600.0, 1000.0]
+    },
+    {
+      "id": "SENS-01",
+      "name": "Star Trackers",
+      "collection": "12_ANTENNAS_AND_SENSORS",
+      "parent": "PB-01",
+      "position_m": [-22.5, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"count": 2, "size": 0.28},
+      "material": "Dark optical baffle / metallic housing",
+      "interfaces": ["PB-01 avionics data bus"]
+    },
+    {
+      "id": "SENS-02",
+      "name": "Optical Cameras",
+      "collection": "12_ANTENNAS_AND_SENSORS",
+      "parent": "PB-01",
+      "position_m": [-24.0, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"count": 2, "radius": 0.16, "length": 0.38},
+      "material": "Dark optical glass / metallic housing",
+      "interfaces": ["PB-01 instrument platform"]
+    },
+    {
+      "id": "SENS-04",
+      "name": "LIDAR Sensor",
+      "collection": "12_ANTENNAS_AND_SENSORS",
+      "parent": "PB-01",
+      "position_m": [-26.2, 0.0, 0.0],
+      "orientation_euler_deg": [0.0, 0.0, 0.0],
+      "dimensions_m": {"radius": 0.22, "length": 0.35},
+      "material": "Dark optical aperture / metallic housing",
+      "interfaces": ["PB-01 instrument platform", "AV-01 avionics"]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "title": "Radiator sizing and thermal balance",
+  "model_class": "First-order lumped Stefan-Boltzmann model; NOT FE/CFD",
+  "equations": [
+    "Q = eps * sigma * A_eff * (T^4 - T_space^4)",
+    "A_eff = n_sides * view_factor * A_panel",
+    "T_eq = (Q / (n_sides * eps * view_factor * sigma * A))^0.25",
+    "Q = mdot * cp * dT_coolant"
+  ],
+  "inputs": {
+    "Q_main_kw": 617.5,
+    "Q_ep_local_kw": 64.5,
+    "emissivity": 0.9,
+    "view_factor": 0.85,
+    "T_space_k": 3.0,
+    "area_available_m2": 260.0,
+    "T_reference_k": 500.0,
+    "pump_flow_kg_s": 2.2,
+    "cp_j_kg_k": 2400.0,
+    "source": "A-003, A-008, A-018; thermal_budget.csv"
+  },
+  "temperature_sizing": [
+    {
+      "T_k": 350.0,
+      "flux_two_sided_w_m2": 1301.9,
+      "flux_one_sided_w_m2": 650.9,
+      "area_two_sided_m2": 474.3,
+      "area_two_sided_margin20_m2": 569.2,
+      "area_one_sided_m2": 948.6,
+      "area_one_sided_margin20_m2": 1138.3,
+      "sufficient_two_sided": false,
+      "sufficient_two_sided_margin20": false,
+      "sufficient_one_sided": false,
+      "sufficient_one_sided_margin20": false
+    },
+    {
+      "T_k": 400.0,
+      "flux_two_sided_w_m2": 2221.0,
+      "flux_one_sided_w_m2": 1110.5,
+      "area_two_sided_m2": 278.0,
+      "area_two_sided_margin20_m2": 333.6,
+      "area_one_sided_m2": 556.1,
+      "area_one_sided_margin20_m2": 667.3,
+      "sufficient_two_sided": false,
+      "sufficient_two_sided_margin20": false,
+      "sufficient_one_sided": false,
+      "sufficient_one_sided_margin20": false
+    },
+    {
+      "T_k": 450.0,
+      "flux_two_sided_w_m2": 3557.6,
+      "flux_one_sided_w_m2": 1778.8,
+      "area_two_sided_m2": 173.6,
+      "area_two_sided_margin20_m2": 208.3,
+      "area_one_sided_m2": 347.1,
+      "area_one_sided_margin20_m2": 416.6,
+      "sufficient_two_sided": true,
+      "sufficient_two_sided_margin20": true,
+      "sufficient_one_sided": false,
+      "sufficient_one_sided_margin20": false
+    },
+    {
+      "T_k": 500.0,
+      "flux_two_sided_w_m2": 5422.3,
+      "flux_one_sided_w_m2": 2711.1,
+      "area_two_sided_m2": 113.9,
+      "area_two_sided_margin20_m2": 136.7,
+      "area_one_sided_m2": 227.8,
+      "area_one_sided_margin20_m2": 273.3,
+      "sufficient_two_sided": true,
+      "sufficient_two_sided_margin20": true,
+      "sufficient_one_sided": true,
+      "sufficient_one_sided_margin20": false
+    },
+    {
+      "T_k": 550.0,
+      "flux_two_sided_w_m2": 7938.8,
+      "flux_one_sided_w_m2": 3969.4,
+      "area_two_sided_m2": 77.8,
+      "area_two_sided_margin20_m2": 93.3,
+      "area_one_sided_m2": 155.6,
+      "area_one_sided_margin20_m2": 186.7,
+      "sufficient_two_sided": true,
+      "sufficient_two_sided_margin20": true,
+      "sufficient_one_sided": true,
+      "sufficient_one_sided_margin20": true
+    },
+    {
+      "T_k": 600.0,
+      "flux_two_sided_w_m2": 11243.7,
+      "flux_one_sided_w_m2": 5621.8,
+      "area_two_sided_m2": 54.9,
+      "area_two_sided_margin20_m2": 65.9,
+      "area_one_sided_m2": 109.8,
+      "area_one_sided_margin20_m2": 131.8,
+      "sufficient_two_sided": true,
+      "sufficient_two_sided_margin20": true,
+      "sufficient_one_sided": true,
+      "sufficient_one_sided_margin20": true
+    },
+    {
+      "T_k": 650.0,
+      "flux_two_sided_w_m2": 15486.6,
+      "flux_one_sided_w_m2": 7743.3,
+      "area_two_sided_m2": 39.9,
+      "area_two_sided_margin20_m2": 47.8,
+      "area_one_sided_m2": 79.7,
+      "area_one_sided_margin20_m2": 95.7,
+      "sufficient_two_sided": true,
+      "sufficient_two_sided_margin20": true,
+      "sufficient_one_sided": true,
+      "sufficient_one_sided_margin20": true
+    }
+  ],
+  "existing_radiator": {
+    "area_m2": 260.0,
+    "T_ref_k": 500.0,
+    "capacity_two_sided_kw": 1409.8,
+    "capacity_one_sided_kw": 704.9,
+    "margin_two_sided": 2.283,
+    "margin_one_sided": 1.142,
+    "equilibrium_T_two_sided_k": 406.8,
+    "equilibrium_T_one_sided_k": 483.7,
+    "area_required_two_sided_at_Tref_m2": 113.9,
+    "area_required_two_sided_margin20_m2": 136.7,
+    "area_required_one_sided_at_Tref_m2": 227.8,
+    "area_required_one_sided_margin20_m2": 273.3,
+    "sufficient_two_sided_at_Tref": true,
+    "sufficient_one_sided_at_Tref": false,
+    "sufficient_two_sided_with_margin": true,
+    "sufficient_one_sided_with_margin": true
+  },
+  "coolant_loop": {
+    "Q_kw": 617.5,
+    "mdot_kg_s": 2.2,
+    "cp_j_kg_k": 2400.0,
+    "deltaT_k": 117.0,
+    "T_in_k": 558.5,
+    "T_out_k": 441.5,
+    "note": "Coolant mean temperature set to the 500 K reference; a real design needs a radiator-to-coolant approach temperature margin."
+  },
+  "wing_temperature_distribution": {
+    "model": "First-order series flow, 12 panels per wing, 2 wings",
+    "panels_per_wing": 12,
+    "heat_per_panel_kw": 25.73,
+    "coolant_drop_per_panel_k": 9.75,
+    "panel_mean_temperatures_k": [
+      553.6,
+      543.9,
+      534.1,
+      524.4,
+      514.6,
+      504.9,
+      495.1,
+      485.4,
+      475.6,
+      465.9,
+      456.1,
+      446.4
+    ],
+    "panel_radiation_estimate_kw": [
+      88.3,
+      82.2,
+      76.5,
+      71.1,
+      65.9,
+      61.1,
+      56.5,
+      52.2,
+      48.1,
+      44.3,
+      40.7,
+      37.3
+    ],
+    "note": "Panel radiation estimate uses local coolant temperature as an upper bound; panel surface temperature is lower by the heat-pipe/fin drop (not modelled)."
+  },
+  "findings": [
+    "At 500 K the 260 m2 radiator rejects about 1410 kW if both faces radiate with view factor 0.85 (margin 2.28x over 617.5 kW).",
+    "If only one face is effective (F=0.85), capacity falls to 705 kW; the 260 m2 area then covers the load without margin (1.14x).",
+    "Equilibrium surface temperature for 260 m2 at 617.5 kW is 406.8 K (two-sided) or 483.7 K (one-sided).",
+    "Two-sided area required at 500 K is 113.9 m2 (136.7 m2 with 20% margin). One-sided: 227.8 m2 (273.3 m2 with margin).",
+    "At 400 K the load needs 278 m2 two-sided, so the existing 260 m2 area would be insufficient at that lower rejection temperature.",
+    "EP thruster waste heat (64.5 kW) is rejected locally and is not part of the main loop."
+  ],
+  "limitations": [
+    "View factor 0.85, emissivity 0.90 and two-sided radiation are assumptions (A-018).",
+    "No orbital environment heat load, albedo, IR backload, fin efficiency or panel-to-panel shadowing is modelled.",
+    "The wing temperature map is a 1-D series-flow coolant estimate, not FE/CFD.",
+    "No transient warm-up, freeze or coolant property variation is modelled."
+  ],
+  "confidence": "Medium"
+}
