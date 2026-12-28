@@ -1,0 +1,150 @@
+{
+  "blend_file": "Blender/hybrid_spacecraft.blend",
+  "object_counts": {
+    "total": 3128,
+    "mesh": 3060,
+    "cameras": 23,
+    "empties": 20,
+    "lights": 5,
+    "curves": 20
+  },
+  "mesh_polygons": 35496,
+  "mesh_vertices": 49450,
+  "materials": 20,
+  "collection_count": 15,
+  "collections": {
+    "01_MAIN_STRUCTURE": {
+      "objects": 926,
+      "hide_render": false
+    },
+    "02_REACTOR_ASSEMBLY": {
+      "objects": 283,
+      "hide_render": false
+    },
+    "03_RADIATOR_SYSTEM": {
+      "objects": 342,
+      "hide_render": false
+    },
+    "04_SOLAR_ARRAYS": {
+      "objects": 428,
+      "hide_render": false
+    },
+    "05_PAYLOAD_MODULE": {
+      "objects": 79,
+      "hide_render": false
+    },
+    "06_AVIONICS": {
+      "objects": 57,
+      "hide_render": false
+    },
+    "07_ELECTRIC_PROPULSION": {
+      "objects": 290,
+      "hide_render": false
+    },
+    "08_NUCLEAR_THERMAL_PROPULSION": {
+      "objects": 94,
+      "hide_render": true
+    },
+    "09_POWER_SYSTEM": {
+      "objects": 229,
+      "hide_render": false
+    },
+    "10_THERMAL_SYSTEM": {
+      "objects": 213,
+      "hide_render": false
+    },
+    "11_STRUCTURAL_CONNECTIONS": {
+      "objects": 28,
+      "hide_render": false
+    },
+    "12_ANTENNAS_AND_SENSORS": {
+      "objects": 70,
+      "hide_render": false
+    },
+    "13_LABELS_AND_ANNOTATIONS": {
+      "objects": 41,
+      "hide_render": true
+    },
+    "14_LIGHTING_AND_CAMERAS": {
+      "objects": 28,
+      "hide_render": false
+    },
+    "15_ANIMATION": {
+      "objects": 20,
+      "hide_render": false
+    }
+  },
+  "lod_counts": {
+    "1": 717,
+    "3": 2231,
+    "2": 112
+  },
+  "subsystem_object_counts": {
+    "AN-01": 18,
+    "AN-02": 4,
+    "AV-01": 48,
+    "EP-01": 220,
+    "ES-01": 28,
+    "NTP-01": 68,
+    "PB-01": 63,
+    "PC-01": 144,
+    "PCS-01": 56,
+    "PM-01": 39,
+    "PT-01": 49,
+    "R-01": 56,
+    "RD-01": 428,
+    "SA-01": 360,
+    "SENS-01": 4,
+    "SENS-02": 12,
+    "SENS-04": 5,
+    "SH-01": 19,
+    "TH-01": 40,
+    "TR-01": 682
+  },
+  "detail_object_count": 2343,
+  "cameras": [
+    "CAM_annotated",
+    "CAM_brayton_detail",
+    "CAM_ep",
+    "CAM_ep_cluster_cutaway",
+    "CAM_exploded",
+    "CAM_front",
+    "CAM_hero",
+    "CAM_hero_v2",
+    "CAM_ntp",
+    "CAM_payload",
+    "CAM_payload_detail",
+    "CAM_power",
+    "CAM_radiator",
+    "CAM_radiator_loop",
+    "CAM_reactor",
+    "CAM_reactor_cutaway",
+    "CAM_side",
+    "CAM_solar",
+    "CAM_solar_detail",
+    "CAM_thermal",
+    "CAM_top",
+    "CAM_truss",
+    "CAM_truss_joint"
+  ],
+  "model_bbox_m": {
+    "min": [
+      -32.031,
+      -22.25,
+      -2.792
+    ],
+    "max": [
+      38.033,
+      15.478,
+      12.03
+    ]
+  },
+  "checks": {
+    "has_15_collections": true,
+    "mesh_over_2500": true,
+    "has_lod1_lod2_lod3": true,
+    "has_detail_cameras": true,
+    "labels_hidden": true,
+    "ntp_hidden": true
+  }
+}

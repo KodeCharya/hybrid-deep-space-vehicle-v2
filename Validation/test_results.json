@@ -1,0 +1,210 @@
+{
+  "summary": {
+    "PASS": 33,
+    "FAIL": 0,
+    "ERROR": 0,
+    "SKIP": 0,
+    "NOT_PERFORMED": 9
+  },
+  "overall": "PASS",
+  "tests": [
+    {
+      "test": "__main__.TestBudgets.test_centre_of_mass_and_inertia",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_consistency_warnings_present",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_mass_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_power_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestBudgets.test_thermal_budget_closure",
+      "category": "TestBudgets",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestCAD.test_cad_compilation",
+      "category": "TestCAD",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestCAD.test_openscad_source_files",
+      "category": "TestCAD",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_assumption_register",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_budget_csv_consistency",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_component_database_fields",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_interface_references_valid",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestConfig.test_master_json_integrity",
+      "category": "TestConfig",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_detailed_component_stls",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_engineering_analysis_files",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_exports_integrity",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestExports.test_renders_and_plots_present",
+      "category": "TestExports",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_assembly_hierarchy",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_blender_open_scad_consistency",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_component_envelope_separation",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_component_ids_registered",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_no_detail_object_name_collisions",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestGeometry.test_openscad_sync_dimensions",
+      "category": "TestGeometry",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ep_equations_independent",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ep_isp_sensitivity_monotonic",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_no_fabricated_results_labelled",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_ntp_equations",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_radiator_area_calculation",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_reactor_energy_balance",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_solar_power_calculation",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestPhysics.test_structural_fe_results",
+      "category": "TestPhysics",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_mission_simulation_results",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_mission_timeseries_csv",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    },
+    {
+      "test": "__main__.TestSimulation.test_simulation_integrates_independently",
+      "category": "TestSimulation",
+      "status": "PASS",
+      "message": ""
+    }
+  ]
+}
